@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f3e6c8">
+  <script>
+    // Apply the guest's preference before the first paint.
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem("invite-theme"); } catch (error) {}
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+        document.querySelector('meta[name="theme-color"]').content = "#10152b";
+      }
+    })();
+  </script>
+
+  <title>Mohit &amp; Anushree · 6–7 March 2027</title>
+  <meta name="description" content="Wedding invitation, schedule, travel details, gallery and RSVP reply card for Mohit Bhargava and Anushree Tayade, 6–7 March 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohit &amp; Anushree · 6–7 March 2027">
+  <meta property="og:description" content="Join the Bhargava and Tayade families to celebrate Mohit &amp; Anushree on 6–7 March 2027. Schedule, dress code, travel notes and RSVP inside.">
+
+  <!-- Preload the local display & editorial serif fonts (no crossorigin so file:// stays error-free) -->
+  <link rel="preload" href="assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2">
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <!-- Subtle handmade paper grain overlay (inline SVG turbulence via CSS) -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Shared SVG symbols for tiny Madhubani leaf-and-dot corner motifs & dividers -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="corner-motif" viewBox="0 0 36 36">
+        <path d="M2 34V16C2 8.2 8.2 2 16 2h18" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M11.5 11.5c0-3.8 2.9-5.4 5.2-5.4-0.2 3-1.9 5.4-5.2 5.4Z" fill="none" stroke="currentColor" stroke-width="0.9"/>
+        <path d="M11.5 11.5c-3.8 0-5.4 2.9-5.4 5.2 3-0.2 5.4-1.9 5.4-5.2Z" fill="none" stroke="currentColor" stroke-width="0.9"/>
+        <circle cx="11.5" cy="11.5" r="1.4" fill="currentColor"/>
+        <circle cx="22" cy="4.2" r="1" fill="currentColor" opacity="0.8"/>
+        <circle cx="4.2" cy="22" r="1" fill="currentColor" opacity="0.8"/>
+      </symbol>
+      <symbol id="lotus-mark" viewBox="0 0 48 24">
+        <path d="M24 20c0-8 5-13 5-13s-2-4-5-6c-3 2-5 6-5 6s5 5 5 13Z" fill="none" stroke="currentColor" stroke-width="1.1"/>
+        <path d="M24 20c-6-1-10-6-11-11 4.5 1 8.4 4.2 11 11Z" fill="none" stroke="currentColor" stroke-width="1.05"/>
+        <path d="M24 20c6-1 10-6 11-11-4.5 1-8.4 4.2-11 11Z" fill="none" stroke="currentColor" stroke-width="1.05"/>
+        <path d="M24 20c-8 1-14-1-18-5 5.8-0.2 12.2 1 18 5Z" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+        <path d="M24 20c8 1 14-1 18-5-5.8-0.2-12.2 1-18 5Z" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+        <circle cx="24" cy="21" r="1.4" fill="currentColor"/>
+      </symbol>
+      <symbol id="wavy-divider" viewBox="0 0 320 20">
+        <path d="M4 10c14-6 28-6 42 0s28 6 42 0 28-6 42 0 28 6 42 0 28-6 42 0 28 6 42 0 28-6 42 0" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="1.5 4.2" stroke-linecap="round"/>
+        <path d="M160 3.5l4.2 6.5-4.2 6.5-4.2-6.5Z" fill="none" stroke="currentColor" stroke-width="1"/>
+        <circle cx="160" cy="10" r="1.4" fill="currentColor"/>
+        <circle cx="132" cy="10" r="1.3" fill="currentColor" opacity="0.85"/>
+        <circle cx="188" cy="10" r="1.3" fill="currentColor" opacity="0.85"/>
+        <circle cx="104" cy="10" r="1" fill="currentColor" opacity="0.65"/>
+        <circle cx="216" cy="10" r="1" fill="currentColor" opacity="0.65"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main id="main">
+    <!-- ================================================================
+         1. HERO
+         ================================================================ -->
+    <section id="top" class="hero" aria-label="Wedding invitation cover">
+      <!-- Floating petals (10 total, CSS-animated, paused when off-screen) -->
+      <div class="petals" data-petal-field aria-hidden="true">
+        <span class="petal petal--1"></span>
+        <span class="petal petal--2"></span>
+        <span class="petal petal--3"></span>
+        <span class="petal petal--4"></span>
+        <span class="petal petal--5"></span>
+        <span class="petal petal--6"></span>
+        <span class="petal petal--7"></span>
+        <span class="petal petal--8"></span>
+        <span class="petal petal--9"></span>
+        <span class="petal petal--10"></span>
+      </div>
+
+      <!-- Full-bleed palace painting dissolving into cream paper (4K 16:9 on desktop, 1440x2560 on mobile) -->
+      <div class="hero__backdrop">
+        <picture>
+          <source media="(min-width: 700px)" srcset="assets/art/palace-hero-4k.webp" type="image/webp" width="3840" height="2160">
+          <img
+            src="assets/art/palace-hero.webp"
+            alt="Watercolour painting of a sunlit cream palace mirrored in a lotus pond with floating diyas"
+            width="1440"
+            height="2560"
+            loading="eager"
+            decoding="sync"
+            fetchpriority="high"
+          >
+        </picture>
+        <div class="hero__veil" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__content container">
+        <!-- Rangbang-style editorial masthead strip -->
+        <header class="masthead">
+          <span class="masthead__item">Bhargava &amp; Tayade</span>
+          <span class="masthead__num" aria-hidden="true">06 · 07</span>
+          <span class="masthead__item" data-bind="mastheadShort">MAR 2027</span>
+        </header>
+
+        <div class="hero__title-lockup">
+          <p class="eyebrow">The Wedding Celebration of</p>
+          <h1 class="hero__names">
+            <span data-bind="groom">Mohit</span>
+            <span class="hero__amp" aria-label="and">&amp;</span>
+            <span data-bind="bride">Anushree</span>
+          </h1>
+          <p class="hero__families">
+            <span data-bind="groomCity">Ujjain</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <span data-bind="brideCity">Mumbai</span>
+          </p>
+          <p class="hero__date" data-bind="heroDate">6 · 7 March 2027</p>
+          <p class="hero__venue-line">
+            <span data-bind="venueNameHero">Raj Vasa</span>
+          </p>
+        </div>
+
+        <!-- Playing-card deck flip reveal (Queen, Venue, King — never cropped or recoloured) -->
+        <div class="card-deck" data-card-deck aria-label="Three illustrated wedding playing cards. Select any card to flip it over.">
+          <button
+            type="button"
+            class="play-card play-card--queen"
+            data-card="queen"
+            data-card-title="Queen of Hearts card featuring Anushree"
+            aria-label="Queen of Hearts card featuring Anushree, face down. Press to flip."
+            aria-pressed="false"
+          >
+            <span class="play-card__inner">
+              <span class="play-card__face play-card__face--back">
+                <img
+                  src="assets/cards/back-shiv-parvati.webp"
+                  alt=""
+                  width="1024"
+                  height="1536"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+              <span class="play-card__face play-card__face--front">
+                <img
+                  src="assets/cards/queen.webp"
+                  alt="Illustrated Queen of Hearts playing card featuring Anushree"
+                  width="1039"
+                  height="1514"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="play-card play-card--venue"
+            data-card="venue"
+            data-card-title="Venue playing card featuring the palace by the water"
+            aria-label="Venue playing card featuring the palace by the water, face down. Press to flip."
+            aria-pressed="false"
+          >
+            <span class="play-card__inner">
+              <span class="play-card__face play-card__face--back">
+                <img
+                  src="assets/cards/back-shiv-parvati.webp"
+                  alt=""
+                  width="1024"
+                  height="1536"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+              <span class="play-card__face play-card__face--front">
+                <img
+                  src="assets/cards/venue.webp"
+                  alt="Illustrated playing card featuring the wedding palace reflected in a lotus pond"
+                  width="1039"
+                  height="1514"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="play-card play-card--king"
+            data-card="king"
+            data-card-title="King of Hearts card featuring Mohit"
+            aria-label="King of Hearts card featuring Mohit, face down. Press to flip."
+            aria-pressed="false"
+          >
+            <span class="play-card__inner">
+              <span class="play-card__face play-card__face--back">
+                <img
+                  src="assets/cards/back-shiv-parvati.webp"
+                  alt=""
+                  width="1024"
+                  height="1536"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+              <span class="play-card__face play-card__face--front">
+                <img
+                  src="assets/cards/king.webp"
+                  alt="Illustrated King of Hearts playing card featuring Mohit"
+                  width="1039"
+                  height="1514"
+                  loading="eager"
+                  decoding="async"
+                >
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <p class="card-deck__hint">Tap any card to turn it over</p>
+
+        <a class="hero__scroll" href="#schedule">
+          <span>Scroll to our days</span>
+          <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="divider-band" aria-hidden="true">
+      <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+    </div>
+
+    <!-- ================================================================
+         2. OUR DAYS (Schedule)
+         ================================================================ -->
+    <section id="schedule" class="section schedule" aria-labelledby="schedule-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="chapter-label">Chapter 01 · The Itinerary</p>
+          <h2 id="schedule-title" class="section-title">Our days</h2>
+          <p class="section-lead">Two sunlit days of turmeric, song, vows, and late-night dancing — all under one sky.</p>
+        </div>
+
+        <nav class="day-jump reveal" aria-label="Jump to wedding day">
+          <a class="day-jump__link" href="#day-saturday">Saturday · 6 Mar 2027</a>
+          <a class="day-jump__link" href="#day-sunday">Sunday · 7 Mar 2027</a>
+          <a class="day-jump__link" href="#day-monday">Monday · 8 Mar 2027</a>
+        </nav>
+
+        <!-- Day 1: Saturday 6 March 2027 -->
+        <div id="day-saturday" class="day-group">
+          <div class="day-banner reveal">
+            <span class="day-banner__rule" aria-hidden="true"></span>
+            <h3 class="day-banner__title">Saturday 6 March 2027</h3>
+            <span class="day-banner__rule" aria-hidden="true"></span>
+          </div>
+
+          <article class="interlude reveal">
+            <p class="interlude__time">7:30 AM onwards</p>
+            <h4 class="interlude__title">Breakfast</h4>
+            <p class="interlude__note">Gather slowly over morning chai and a warm table before the marigold rush begins.</p>
+          </article>
+
+          <article class="event-panel event-panel--haldi reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/haldi.webp"
+                alt="Arched palace courtyard adorned with marigolds and a brass platter of turmeric resting on a crimson bolster"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Saturday 6 March 2027</p>
+              <p class="event-panel__time">10:00 AM onwards</p>
+              <h4 class="event-panel__title">Haldi</h4>
+              <p class="event-panel__subtitle">“Phoolon Ki Haldi”</p>
+              <p class="event-panel__note">Fresh marigold petals, laughter, and sunlit turmeric blessings.</p>
+            </div>
+          </article>
+
+          <article class="event-panel event-panel--mehendi reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/mehendi.webp"
+                alt="Watercolour illustration of hands painted with intricate henna patterns and red alta circles over marigold wash"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Saturday 6 March 2027</p>
+              <p class="event-panel__time">11:30 AM onwards</p>
+              <h4 class="event-panel__title">Mehendi</h4>
+              <p class="event-panel__note">Intricate henna, easy conversations, and folk tunes drifting through the afternoon.</p>
+            </div>
+          </article>
+
+          <article class="event-panel event-panel--chaak reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/chaak-bhaat-hall.webp"
+                alt="Sunlit scalloped-arch palace corridor with a lotus-engraved brass Bhaat platter holding crimson and saffron silk sarees, marigold blooms, green bangles, coconut with betel leaves, and a brass kalash"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Saturday 6 March 2027</p>
+              <p class="event-panel__time">12:30 PM onwards</p>
+              <h4 class="event-panel__title">Chaak &amp; Bhaat</h4>
+              <p class="event-panel__subtitle">Snacks and lunch</p>
+              <p class="event-panel__note">Family traditions, warm welcomes, and a generous midday feast.</p>
+            </div>
+          </article>
+
+          <article class="event-panel event-panel--borchoti reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/borchoti.webp"
+                alt="Dusk gazebo beside a glowing pool lit with floating diyas, bolster cushions, and warm sunset clouds"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Saturday 6 March 2027</p>
+              <p class="event-panel__time">5:00 PM onwards</p>
+              <h4 class="event-panel__title">Borchoti</h4>
+              <p class="event-panel__subtitle">Dinner to follow</p>
+              <p class="event-panel__note">Golden hour by the water, lanterns lit at dusk, and dinner beneath the first stars.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider-band divider-band--compact" aria-hidden="true">
+          <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+        </div>
+
+        <!-- Day 2: Sunday 7 March 2027 -->
+        <div id="day-sunday" class="day-group">
+          <div class="day-banner reveal">
+            <span class="day-banner__rule" aria-hidden="true"></span>
+            <h3 class="day-banner__title">Sunday 7 March 2027</h3>
+            <span class="day-banner__rule" aria-hidden="true"></span>
+          </div>
+
+          <article class="interlude reveal">
+            <p class="interlude__time">7:30 AM</p>
+            <h4 class="interlude__title">Breakfast</h4>
+            <p class="interlude__note">Fuel up early — the dhol calls soon after.</p>
+          </article>
+
+          <article class="event-panel event-panel--baraat reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/baraat.webp"
+                alt="Ceremonial white mare in crimson and gold trappings standing beside twin dhol drums before a marigold-draped palace entrance"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Sunday 7 March 2027</p>
+              <p class="event-panel__time">8:30 AM</p>
+              <h4 class="event-panel__title">Baraat</h4>
+              <p class="event-panel__note">Bring your brightest smile and dancing shoes as Mohit arrives to the beat of the dhol.</p>
+            </div>
+          </article>
+
+          <article class="interlude reveal">
+            <p class="interlude__time">9:00 AM</p>
+            <h4 class="interlude__title">Groom's Swaagat</h4>
+            <p class="interlude__note">A joyful doorway welcome as both families come together.</p>
+          </article>
+
+          <article class="event-panel event-panel--wedding reveal">
+            <div class="event-panel__art">
+              <img
+                src="assets/art/wedding.webp"
+                alt="Bride and groom walking hand in hand towards a floral carved mandap reflected across calm blue water"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Sunday 7 March 2027</p>
+              <p class="event-panel__time">9:30 AM to 1:00 PM</p>
+              <h4 class="event-panel__title">The Wedding</h4>
+              <p class="event-panel__subtitle">Mangalashtaka and main vidhi</p>
+              <p class="event-panel__note">Blessings, garlands, sacred vows, and the moment we become one family.</p>
+            </div>
+          </article>
+
+          <!-- Night-blue theme ONLY inside the Party panel -->
+          <article class="event-panel event-panel--party reveal">
+            <div class="event-panel__art event-panel__art--party">
+              <img
+                src="assets/art/party.webp"
+                alt="Night sky lit by golden fireworks above an illuminated poolside gazebo with dholak and harmonium"
+                width="900"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="event-panel__body ornate-frame ornate-frame--party">
+              <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+              <p class="event-panel__day">Sunday 7 March 2027</p>
+              <p class="event-panel__time">From 7:00 PM</p>
+              <h4 class="event-panel__title">Just Married, Let's Party!</h4>
+              <p class="event-panel__note">String lights, music, sparks over the water, and every song worth losing your voice for.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Day 3: Monday 8 March 2027 Check-out -->
+        <div id="day-monday" class="day-group">
+          <article class="checkout-strip reveal">
+            <p class="chapter-label">Monday 8 March 2027</p>
+            <p class="checkout-strip__time">Check-out · 10:00 AM</p>
+            <p class="checkout-strip__note">Thank you for filling our weekend with warmth. Wishing you a safe journey home.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-band" aria-hidden="true">
+      <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+    </div>
+
+    <!-- ================================================================
+         3. RSVP REPLY CARD
+         ================================================================ -->
+    <section id="rsvp" class="section rsvp" aria-labelledby="rsvp-title">
+      <div class="container container--narrow">
+        <div class="reply-card reveal">
+          <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+
+          <!-- Top magazine strip matching reference -->
+          <div class="reply-card__masthead">
+            <span>Mohit &amp; Anushree</span>
+            <span class="reply-card__num" aria-hidden="true">03</span>
+            <span data-bind="mastheadShort">MAR 2027</span>
+          </div>
+
+          <p class="reply-card__eyebrow">Reply Card</p>
+          <h2 id="rsvp-title" class="reply-card__title">Save us a seat</h2>
+          <p class="reply-card__lead">Fill in the card below. It goes straight to our families.</p>
+
+          <!-- Detach perforation line -->
+          <div class="detach-line" aria-hidden="true">
+            <span class="detach-line__label">Detach and return</span>
+            <span class="detach-line__rule"></span>
+          </div>
+
+          <!-- Kindly reply + postage stamp badge -->
+          <div class="reply-card__top-row">
+            <div>
+              <h3 class="reply-card__subhead">Kindly reply</h3>
+              <p class="reply-card__deadline">
+                by <span data-bind="rsvpDeadlineFull">TODO: Wednesday, 10 February 2027</span>
+              </p>
+            </div>
+            <div class="stamp-badge" aria-label="RSVP reply-by date stamp">
+              <span class="stamp-badge__label">RSVP</span>
+              <span class="stamp-badge__day" data-bind="stampDay">10</span>
+              <span class="stamp-badge__month" data-bind="stampMonth">FEB</span>
+              <span class="stamp-badge__year" data-bind="stampYear">2027</span>
+            </div>
+          </div>
+
+          <!-- Preview mode banner (hidden once RSVP_ENDPOINT is set) -->
+          <div id="rsvp-preview-banner" class="notice-banner notice-banner--preview" hidden>
+            <strong>Preview mode:</strong> The Google Sheet link in <code>site.config.js</code> is still a placeholder. You can test validation and preview a reply right here — nothing is sent yet.
+          </div>
+
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <!-- Honeypot field for bots (hidden visually and from assistive tech) -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="rsvp-website">Leave this field empty</label>
+              <input id="rsvp-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="rsvp-name">Your full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="rsvp-name" name="fullName" type="text" required autocomplete="name" placeholder="e.g. Rohan Sharma">
+              <p class="field__error" id="err-name" role="alert"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field__label" for="rsvp-phone">Phone or WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                <input id="rsvp-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98XXX XXXXX">
+                <p class="field__error" id="err-phone" role="alert"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="rsvp-email">Email <span class="opt">(optional, for updates)</span></label>
+                <input id="rsvp-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+                <p class="field__error" id="err-email" role="alert"></p>
+              </div>
+            </div>
+
+            <fieldset class="field fieldset-choice">
+              <legend class="field__label">Will you be there? <span class="req" aria-hidden="true">*</span></legend>
+              <div class="choice-stack">
+                <label class="choice-card">
+                  <input type="radio" name="attending" value="Joyfully accepts" required>
+                  <span class="choice-card__dot" aria-hidden="true"></span>
+                  <span class="choice-card__text">Joyfully accepts</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="attending" value="Regretfully declines" required>
+                  <span class="choice-card__dot" aria-hidden="true"></span>
+                  <span class="choice-card__text">Regretfully declines</span>
+                </label>
+              </div>
+              <p class="field__error" id="err-attending" role="alert"></p>
+            </fieldset>
+
+            <!-- Shown only when "Joyfully accepts" is selected -->
+            <div id="attending-details" class="attending-details" hidden>
+              <fieldset class="field">
+                <legend class="field__label">Which days will you join? <span class="req" aria-hidden="true">*</span></legend>
+                <div id="rsvp-days-list" class="days-choice-grid"></div>
+                <p class="field__error" id="err-days" role="alert"></p>
+              </fieldset>
+
+              <div class="field-row">
+                <div class="field">
+                  <label class="field__label" for="rsvp-guests">Guests including you <span class="req" aria-hidden="true">*</span></label>
+                  <select id="rsvp-guests" name="guestCount">
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                    <option value="7">7 guests</option>
+                    <option value="8">8 guests</option>
+                    <option value="9">9 guests</option>
+                    <option value="10">10 guests</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="rsvp-diet">Dietary needs <span class="opt">(optional)</span></label>
+                  <input id="rsvp-diet" name="dietary" type="text" placeholder="e.g. Pure veg, Jain, allergies">
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="rsvp-others">Names of others in your party <span class="opt">(if more than 1)</span></label>
+                <textarea id="rsvp-others" name="otherNames" rows="2" placeholder="One per line or separated by commas"></textarea>
+              </div>
+
+              <fieldset class="field fieldset-choice">
+                <legend class="field__label">Side <span class="req" aria-hidden="true">*</span></legend>
+                <div class="choice-stack choice-stack--grid">
+                  <label class="choice-card">
+                    <input type="radio" name="side" value="Bhargava family and friends">
+                    <span class="choice-card__dot" aria-hidden="true"></span>
+                    <span class="choice-card__text">Bhargava family and friends</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="side" value="Tayade family and friends">
+                    <span class="choice-card__dot" aria-hidden="true"></span>
+                    <span class="choice-card__text">Tayade family and friends</span>
+                  </label>
+                </div>
+                <p class="field__error" id="err-side" role="alert"></p>
+              </fieldset>
+
+              <div class="field-row">
+                <div class="field">
+                  <label class="field__label" for="rsvp-arrival">Arrival day</label>
+                  <select id="rsvp-arrival" name="arrivalDay">
+                    <option value="">Choose a day</option>
+                    <option value="Friday 5 March 2027">Friday 5 March 2027</option>
+                    <option value="Saturday 6 March 2027 (morning)">Saturday 6 March 2027 (morning)</option>
+                    <option value="Saturday 6 March 2027 (afternoon/evening)">Saturday 6 March 2027 (afternoon/evening)</option>
+                    <option value="Sunday 7 March 2027">Sunday 7 March 2027</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="rsvp-departure">Departure day</label>
+                  <select id="rsvp-departure" name="departureDay">
+                    <option value="">Choose a day</option>
+                    <option value="Saturday 6 March 2027">Saturday 6 March 2027</option>
+                    <option value="Sunday 7 March 2027">Sunday 7 March 2027</option>
+                    <option value="Monday 8 March 2027 (check-out 10:00 AM)">Monday 8 March 2027 (10:00 AM)</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label-with-count">
+                <label class="field__label" for="rsvp-message">A message for the couple <span class="opt">(optional)</span></label>
+                <span class="char-count" id="msg-count">0 / 800</span>
+              </div>
+              <textarea id="rsvp-message" name="message" rows="3" maxlength="800" placeholder="Wishes, song requests, or a note for Mohit &amp; Anushree"></textarea>
+            </div>
+
+            <div class="rsvp-actions">
+              <button id="rsvp-submit" type="submit" class="btn btn--primary">Send our reply</button>
+              <p class="rsvp-form__privacy">Your reply goes straight to our families' private sheet — no tracking, no third-party cookies.</p>
+            </div>
+
+            <!-- Live status region for screen readers -->
+            <div id="rsvp-status" class="rsvp-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Success / Preview / Error states (managed by app.js) -->
+          <div id="rsvp-result" class="rsvp-result" hidden tabindex="-1" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-band" aria-hidden="true">
+      <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+    </div>
+
+    <!-- ================================================================
+         4. DRESS CODE
+         ================================================================ -->
+    <section id="dress-code" class="section dress-code" aria-labelledby="dress-title">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <p class="chapter-label">Chapter 02 · Attire Moods</p>
+          <h2 id="dress-title" class="section-title">Dress code</h2>
+          <p class="section-lead" data-bind="dressCodeNote">Suggested colour moods only — wear whatever makes you feel joyful and comfortable.</p>
+        </div>
+
+        <div id="dress-code-coming-soon" class="dress-soon-card ornate-frame reveal">
+          <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="lotus-mark" aria-hidden="true"><use href="#lotus-mark"/></svg>
+          <p class="dress-soon-card__title">Coming soon</p>
+          <p class="dress-soon-card__note" data-bind="dressCodeComingSoonText">Attire guidance and colour moods for both days will be shared here soon.</p>
+        </div>
+
+        <ul id="dress-code-list" class="editorial-list reveal" aria-label="Dress code by event" hidden></ul>
+      </div>
+    </section>
+
+    <div class="divider-band" aria-hidden="true">
+      <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+    </div>
+
+    <!-- ================================================================
+         5. MAPS + TRANSIT
+         ================================================================ -->
+    <section id="travel" class="section travel" aria-labelledby="travel-title">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <p class="chapter-label">Chapter 03 · Finding Us</p>
+          <h2 id="travel-title" class="section-title">Maps &amp; transit</h2>
+          <p class="section-lead">Everything you need to arrive calmly and on time.</p>
+        </div>
+
+        <div class="venue-card ornate-frame reveal">
+          <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+
+          <p class="venue-card__eyebrow">The Venue</p>
+          <h3 class="venue-card__name" data-bind="venueName">Raj Vasa</h3>
+          <address id="venue-address" class="venue-card__address"></address>
+
+          <div class="venue-card__actions">
+            <a id="btn-maps" class="btn btn--primary" href="#travel" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a id="btn-directions" class="btn btn--outline" href="#travel" target="_blank" rel="noopener noreferrer">Directions</a>
+          </div>
+          <p id="maps-pending-note" class="helper-note" hidden>Map and directions links will be added shortly.</p>
+        </div>
+
+        <!-- Map card (@mapcn/map style) + Scannable QR card (@beui/qr-code style) -->
+        <div class="maps-qr-grid reveal">
+          <div class="map-card ornate-frame" aria-label="Interactive venue map preview">
+            <div class="map-card__viewport">
+              <div class="map-card__canvas" id="map-canvas">
+                <img
+                  class="map-card__art"
+                  src="assets/art/venue-map.webp"
+                  alt="Stylised map of Ujjain and the Shipra River generated with Terraink and OpenStreetMap data"
+                  width="720"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                >
+
+                <div class="map-pin" aria-hidden="true">
+                  <span class="map-pin__pulse"></span>
+                  <span class="map-pin__dot"></span>
+                </div>
+              </div>
+
+              <div class="map-card__compass" aria-hidden="true">
+                <svg viewBox="0 0 28 28" width="22" height="22">
+                  <path d="M14 3 L17.2 14 L14 11.8 L10.8 14 Z" fill="#6a1b2d"/>
+                  <path d="M14 25 L17.2 14 L14 16.2 L10.8 14 Z" fill="#b8862a"/>
+                </svg>
+              </div>
+
+              <div class="map-card__controls" role="group" aria-label="Map zoom controls">
+                <button type="button" class="map-ctrl" id="map-zoom-in" aria-label="Zoom in map">+</button>
+                <button type="button" class="map-ctrl" id="map-zoom-out" aria-label="Zoom out map">−</button>
+                <button type="button" class="map-ctrl" id="map-reset" aria-label="Reset map view">⌖</button>
+              </div>
+
+              <div class="map-card__popup">
+                <p class="map-card__popup-title" data-bind="venueName">Raj Vasa</p>
+                <p class="map-card__popup-sub">Open pin in Google Maps for live route &amp; traffic</p>
+                <div class="map-card__popup-row">
+                  <a class="map-card__popup-link" id="map-card-link" href="https://maps.app.goo.gl/jds25HbtxD7WqfcYA" target="_blank" rel="noopener noreferrer">View live pin →</a>
+                  <span class="map-card__credit">© OpenStreetMap · Terraink</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="qr-card ornate-frame" aria-label="Scannable QR code for venue location">
+            <span class="qr-card__badge">SCAN</span>
+            <div class="qr-frame-wrap">
+              <span class="qr-corner qr-corner--tl" aria-hidden="true"></span>
+              <span class="qr-corner qr-corner--tr" aria-hidden="true"></span>
+              <span class="qr-corner qr-corner--bl" aria-hidden="true"></span>
+              <span class="qr-corner qr-corner--br" aria-hidden="true"></span>
+              <div class="qr-stage" data-qr-stage>
+                <span class="qr-scan-line" aria-hidden="true"></span>
+                <svg class="qr-svg" viewBox="0 0 41 41" width="216" height="216" role="img" aria-label="QR code linking to https://maps.app.goo.gl/jds25HbtxD7WqfcYA"><rect width="41" height="41" rx="2.5" fill="#fbf3df"/><rect x="4" y="4" width="7" height="7" rx="1.6" fill="#6a1b2d"/><rect x="5" y="5" width="5" height="5" rx="1.05" fill="#fbf3df"/><rect x="6" y="6" width="3" height="3" rx="0.85" fill="#6a1b2d"/><rect x="30" y="4" width="7" height="7" rx="1.6" fill="#6a1b2d"/><rect x="31" y="5" width="5" height="5" rx="1.05" fill="#fbf3df"/><rect x="32" y="6" width="3" height="3" rx="0.85" fill="#6a1b2d"/><rect x="4" y="30" width="7" height="7" rx="1.6" fill="#6a1b2d"/><rect x="5" y="31" width="5" height="5" rx="1.05" fill="#fbf3df"/><rect x="6" y="32" width="3" height="3" rx="0.85" fill="#6a1b2d"/><defs><rect id="qm" width="0.94" height="0.94" rx="0.3"/></defs><g class="qr-dots" fill="#6a1b2d"><use href="#qm" x="13.03" y="4.03"/><use href="#qm" x="15.03" y="4.03"/><use href="#qm" x="16.03" y="4.03"/><use href="#qm" x="19.03" y="4.03"/><use href="#qm" x="22.03" y="4.03"/><use href="#qm" x="23.03" y="4.03"/><use href="#qm" x="24.03" y="4.03"/><use href="#qm" x="25.03" y="4.03"/><use href="#qm" x="27.03" y="4.03"/><use href="#qm" x="12.03" y="5.03"/><use href="#qm" x="14.03" y="5.03"/><use href="#qm" x="18.03" y="5.03"/><use href="#qm" x="20.03" y="5.03"/><use href="#qm" x="21.03" y="5.03"/><use href="#qm" x="24.03" y="5.03"/><use href="#qm" x="27.03" y="5.03"/><use href="#qm" x="12.03" y="6.03"/><use href="#qm" x="13.03" y="6.03"/><use href="#qm" x="15.03" y="6.03"/><use href="#qm" x="16.03" y="6.03"/><use href="#qm" x="19.03" y="6.03"/><use href="#qm" x="20.03" y="6.03"/><use href="#qm" x="22.03" y="6.03"/><use href="#qm" x="24.03" y="6.03"/><use href="#qm" x="27.03" y="6.03"/><use href="#qm" x="28.03" y="6.03"/><use href="#qm" x="13.03" y="7.03"/><use href="#qm" x="16.03" y="7.03"/><use href="#qm" x="19.03" y="7.03"/><use href="#qm" x="22.03" y="7.03"/><use href="#qm" x="23.03" y="7.03"/><use href="#qm" x="26.03" y="7.03"/><use href="#qm" x="27.03" y="7.03"/><use href="#qm" x="13.03" y="8.03"/><use href="#qm" x="16.03" y="8.03"/><use href="#qm" x="17.03" y="8.03"/><use href="#qm" x="20.03" y="8.03"/><use href="#qm" x="21.03" y="8.03"/><use href="#qm" x="22.03" y="8.03"/><use href="#qm" x="28.03" y="8.03"/><use href="#qm" x="14.03" y="9.03"/><use href="#qm" x="18.03" y="9.03"/><use href="#qm" x="19.03" y="9.03"/><use href="#qm" x="21.03" y="9.03"/><use href="#qm" x="22.03" y="9.03"/><use href="#qm" x="26.03" y="9.03"/><use href="#qm" x="28.03" y="9.03"/><use href="#qm" x="12.03" y="10.03"/><use href="#qm" x="14.03" y="10.03"/><use href="#qm" x="16.03" y="10.03"/><use href="#qm" x="18.03" y="10.03"/><use href="#qm" x="20.03" y="10.03"/><use href="#qm" x="22.03" y="10.03"/><use href="#qm" x="24.03" y="10.03"/><use href="#qm" x="26.03" y="10.03"/><use href="#qm" x="28.03" y="10.03"/><use href="#qm" x="17.03" y="11.03"/><use href="#qm" x="20.03" y="11.03"/><use href="#qm" x="21.03" y="11.03"/><use href="#qm" x="22.03" y="11.03"/><use href="#qm" x="23.03" y="11.03"/><use href="#qm" x="26.03" y="11.03"/><use href="#qm" x="28.03" y="11.03"/><use href="#qm" x="5.03" y="12.03"/><use href="#qm" x="6.03" y="12.03"/><use href="#qm" x="7.03" y="12.03"/><use href="#qm" x="9.03" y="12.03"/><use href="#qm" x="10.03" y="12.03"/><use href="#qm" x="14.03" y="12.03"/><use href="#qm" x="15.03" y="12.03"/><use href="#qm" x="16.03" y="12.03"/><use href="#qm" x="19.03" y="12.03"/><use href="#qm" x="20.03" y="12.03"/><use href="#qm" x="21.03" y="12.03"/><use href="#qm" x="22.03" y="12.03"/><use href="#qm" x="25.03" y="12.03"/><use href="#qm" x="34.03" y="12.03"/><use href="#qm" x="35.03" y="12.03"/><use href="#qm" x="5.03" y="13.03"/><use href="#qm" x="6.03" y="13.03"/><use href="#qm" x="8.03" y="13.03"/><use href="#qm" x="9.03" y="13.03"/><use href="#qm" x="11.03" y="13.03"/><use href="#qm" x="13.03" y="13.03"/><use href="#qm" x="14.03" y="13.03"/><use href="#qm" x="17.03" y="13.03"/><use href="#qm" x="18.03" y="13.03"/><use href="#qm" x="19.03" y="13.03"/><use href="#qm" x="21.03" y="13.03"/><use href="#qm" x="22.03" y="13.03"/><use href="#qm" x="23.03" y="13.03"/><use href="#qm" x="25.03" y="13.03"/><use href="#qm" x="26.03" y="13.03"/><use href="#qm" x="27.03" y="13.03"/><use href="#qm" x="28.03" y="13.03"/><use href="#qm" x="30.03" y="13.03"/><use href="#qm" x="31.03" y="13.03"/><use href="#qm" x="33.03" y="13.03"/><use href="#qm" x="34.03" y="13.03"/><use href="#qm" x="36.03" y="13.03"/><use href="#qm" x="4.03" y="14.03"/><use href="#qm" x="6.03" y="14.03"/><use href="#qm" x="7.03" y="14.03"/><use href="#qm" x="8.03" y="14.03"/><use href="#qm" x="10.03" y="14.03"/><use href="#qm" x="12.03" y="14.03"/><use href="#qm" x="13.03" y="14.03"/><use href="#qm" x="14.03" y="14.03"/><use href="#qm" x="18.03" y="14.03"/><use href="#qm" x="20.03" y="14.03"/><use href="#qm" x="22.03" y="14.03"/><use href="#qm" x="25.03" y="14.03"/><use href="#qm" x="26.03" y="14.03"/><use href="#qm" x="27.03" y="14.03"/><use href="#qm" x="28.03" y="14.03"/><use href="#qm" x="30.03" y="14.03"/><use href="#qm" x="31.03" y="14.03"/><use href="#qm" x="32.03" y="14.03"/><use href="#qm" x="33.03" y="14.03"/><use href="#qm" x="35.03" y="14.03"/><use href="#qm" x="36.03" y="14.03"/><use href="#qm" x="4.03" y="15.03"/><use href="#qm" x="6.03" y="15.03"/><use href="#qm" x="11.03" y="15.03"/><use href="#qm" x="12.03" y="15.03"/><use href="#qm" x="13.03" y="15.03"/><use href="#qm" x="16.03" y="15.03"/><use href="#qm" x="18.03" y="15.03"/><use href="#qm" x="19.03" y="15.03"/><use href="#qm" x="20.03" y="15.03"/><use href="#qm" x="21.03" y="15.03"/><use href="#qm" x="24.03" y="15.03"/><use href="#qm" x="26.03" y="15.03"/><use href="#qm" x="27.03" y="15.03"/><use href="#qm" x="29.03" y="15.03"/><use href="#qm" x="30.03" y="15.03"/><use href="#qm" x="31.03" y="15.03"/><use href="#qm" x="33.03" y="15.03"/><use href="#qm" x="35.03" y="15.03"/><use href="#qm" x="36.03" y="15.03"/><use href="#qm" x="5.03" y="16.03"/><use href="#qm" x="6.03" y="16.03"/><use href="#qm" x="10.03" y="16.03"/><use href="#qm" x="12.03" y="16.03"/><use href="#qm" x="13.03" y="16.03"/><use href="#qm" x="14.03" y="16.03"/><use href="#qm" x="16.03" y="16.03"/><use href="#qm" x="19.03" y="16.03"/><use href="#qm" x="20.03" y="16.03"/><use href="#qm" x="23.03" y="16.03"/><use href="#qm" x="24.03" y="16.03"/><use href="#qm" x="26.03" y="16.03"/><use href="#qm" x="29.03" y="16.03"/><use href="#qm" x="31.03" y="16.03"/><use href="#qm" x="32.03" y="16.03"/><use href="#qm" x="33.03" y="16.03"/><use href="#qm" x="36.03" y="16.03"/><use href="#qm" x="4.03" y="17.03"/><use href="#qm" x="5.03" y="17.03"/><use href="#qm" x="6.03" y="17.03"/><use href="#qm" x="8.03" y="17.03"/><use href="#qm" x="11.03" y="17.03"/><use href="#qm" x="13.03" y="17.03"/><use href="#qm" x="15.03" y="17.03"/><use href="#qm" x="16.03" y="17.03"/><use href="#qm" x="17.03" y="17.03"/><use href="#qm" x="20.03" y="17.03"/><use href="#qm" x="21.03" y="17.03"/><use href="#qm" x="24.03" y="17.03"/><use href="#qm" x="27.03" y="17.03"/><use href="#qm" x="28.03" y="17.03"/><use href="#qm" x="29.03" y="17.03"/><use href="#qm" x="31.03" y="17.03"/><use href="#qm" x="35.03" y="17.03"/><use href="#qm" x="8.03" y="18.03"/><use href="#qm" x="9.03" y="18.03"/><use href="#qm" x="10.03" y="18.03"/><use href="#qm" x="11.03" y="18.03"/><use href="#qm" x="12.03" y="18.03"/><use href="#qm" x="13.03" y="18.03"/><use href="#qm" x="14.03" y="18.03"/><use href="#qm" x="15.03" y="18.03"/><use href="#qm" x="17.03" y="18.03"/><use href="#qm" x="18.03" y="18.03"/><use href="#qm" x="19.03" y="18.03"/><use href="#qm" x="20.03" y="18.03"/><use href="#qm" x="23.03" y="18.03"/><use href="#qm" x="24.03" y="18.03"/><use href="#qm" x="26.03" y="18.03"/><use href="#qm" x="28.03" y="18.03"/><use href="#qm" x="30.03" y="18.03"/><use href="#qm" x="32.03" y="18.03"/><use href="#qm" x="5.03" y="19.03"/><use href="#qm" x="9.03" y="19.03"/><use href="#qm" x="19.03" y="19.03"/><use href="#qm" x="21.03" y="19.03"/><use href="#qm" x="22.03" y="19.03"/><use href="#qm" x="25.03" y="19.03"/><use href="#qm" x="27.03" y="19.03"/><use href="#qm" x="29.03" y="19.03"/><use href="#qm" x="30.03" y="19.03"/><use href="#qm" x="31.03" y="19.03"/><use href="#qm" x="32.03" y="19.03"/><use href="#qm" x="33.03" y="19.03"/><use href="#qm" x="34.03" y="19.03"/><use href="#qm" x="4.03" y="20.03"/><use href="#qm" x="5.03" y="20.03"/><use href="#qm" x="6.03" y="20.03"/><use href="#qm" x="8.03" y="20.03"/><use href="#qm" x="9.03" y="20.03"/><use href="#qm" x="10.03" y="20.03"/><use href="#qm" x="11.03" y="20.03"/><use href="#qm" x="12.03" y="20.03"/><use href="#qm" x="14.03" y="20.03"/><use href="#qm" x="18.03" y="20.03"/><use href="#qm" x="19.03" y="20.03"/><use href="#qm" x="20.03" y="20.03"/><use href="#qm" x="24.03" y="20.03"/><use href="#qm" x="25.03" y="20.03"/><use href="#qm" x="26.03" y="20.03"/><use href="#qm" x="27.03" y="20.03"/><use href="#qm" x="28.03" y="20.03"/><use href="#qm" x="29.03" y="20.03"/><use href="#qm" x="30.03" y="20.03"/><use href="#qm" x="32.03" y="20.03"/><use href="#qm" x="34.03" y="20.03"/><use href="#qm" x="5.03" y="21.03"/><use href="#qm" x="6.03" y="21.03"/><use href="#qm" x="8.03" y="21.03"/><use href="#qm" x="13.03" y="21.03"/><use href="#qm" x="14.03" y="21.03"/><use href="#qm" x="15.03" y="21.03"/><use href="#qm" x="16.03" y="21.03"/><use href="#qm" x="17.03" y="21.03"/><use href="#qm" x="19.03" y="21.03"/><use href="#qm" x="20.03" y="21.03"/><use href="#qm" x="24.03" y="21.03"/><use href="#qm" x="27.03" y="21.03"/><use href="#qm" x="28.03" y="21.03"/><use href="#qm" x="29.03" y="21.03"/><use href="#qm" x="30.03" y="21.03"/><use href="#qm" x="32.03" y="21.03"/><use href="#qm" x="33.03" y="21.03"/><use href="#qm" x="35.03" y="21.03"/><use href="#qm" x="36.03" y="21.03"/><use href="#qm" x="4.03" y="22.03"/><use href="#qm" x="5.03" y="22.03"/><use href="#qm" x="7.03" y="22.03"/><use href="#qm" x="9.03" y="22.03"/><use href="#qm" x="10.03" y="22.03"/><use href="#qm" x="11.03" y="22.03"/><use href="#qm" x="12.03" y="22.03"/><use href="#qm" x="13.03" y="22.03"/><use href="#qm" x="14.03" y="22.03"/><use href="#qm" x="16.03" y="22.03"/><use href="#qm" x="21.03" y="22.03"/><use href="#qm" x="22.03" y="22.03"/><use href="#qm" x="24.03" y="22.03"/><use href="#qm" x="28.03" y="22.03"/><use href="#qm" x="29.03" y="22.03"/><use href="#qm" x="31.03" y="22.03"/><use href="#qm" x="32.03" y="22.03"/><use href="#qm" x="34.03" y="22.03"/><use href="#qm" x="35.03" y="22.03"/><use href="#qm" x="4.03" y="23.03"/><use href="#qm" x="5.03" y="23.03"/><use href="#qm" x="9.03" y="23.03"/><use href="#qm" x="12.03" y="23.03"/><use href="#qm" x="16.03" y="23.03"/><use href="#qm" x="18.03" y="23.03"/><use href="#qm" x="21.03" y="23.03"/><use href="#qm" x="22.03" y="23.03"/><use href="#qm" x="23.03" y="23.03"/><use href="#qm" x="26.03" y="23.03"/><use href="#qm" x="27.03" y="23.03"/><use href="#qm" x="30.03" y="23.03"/><use href="#qm" x="32.03" y="23.03"/><use href="#qm" x="35.03" y="23.03"/><use href="#qm" x="7.03" y="24.03"/><use href="#qm" x="8.03" y="24.03"/><use href="#qm" x="9.03" y="24.03"/><use href="#qm" x="10.03" y="24.03"/><use href="#qm" x="11.03" y="24.03"/><use href="#qm" x="12.03" y="24.03"/><use href="#qm" x="14.03" y="24.03"/><use href="#qm" x="16.03" y="24.03"/><use href="#qm" x="17.03" y="24.03"/><use href="#qm" x="18.03" y="24.03"/><use href="#qm" x="19.03" y="24.03"/><use href="#qm" x="28.03" y="24.03"/><use href="#qm" x="32.03" y="24.03"/><use href="#qm" x="33.03" y="24.03"/><use href="#qm" x="34.03" y="24.03"/><use href="#qm" x="36.03" y="24.03"/><use href="#qm" x="4.03" y="25.03"/><use href="#qm" x="6.03" y="25.03"/><use href="#qm" x="7.03" y="25.03"/><use href="#qm" x="11.03" y="25.03"/><use href="#qm" x="12.03" y="25.03"/><use href="#qm" x="14.03" y="25.03"/><use href="#qm" x="16.03" y="25.03"/><use href="#qm" x="21.03" y="25.03"/><use href="#qm" x="24.03" y="25.03"/><use href="#qm" x="25.03" y="25.03"/><use href="#qm" x="26.03" y="25.03"/><use href="#qm" x="27.03" y="25.03"/><use href="#qm" x="28.03" y="25.03"/><use href="#qm" x="29.03" y="25.03"/><use href="#qm" x="30.03" y="25.03"/><use href="#qm" x="34.03" y="25.03"/><use href="#qm" x="36.03" y="25.03"/><use href="#qm" x="8.03" y="26.03"/><use href="#qm" x="10.03" y="26.03"/><use href="#qm" x="13.03" y="26.03"/><use href="#qm" x="15.03" y="26.03"/><use href="#qm" x="16.03" y="26.03"/><use href="#qm" x="18.03" y="26.03"/><use href="#qm" x="19.03" y="26.03"/><use href="#qm" x="22.03" y="26.03"/><use href="#qm" x="23.03" y="26.03"/><use href="#qm" x="24.03" y="26.03"/><use href="#qm" x="27.03" y="26.03"/><use href="#qm" x="29.03" y="26.03"/><use href="#qm" x="31.03" y="26.03"/><use href="#qm" x="34.03" y="26.03"/><use href="#qm" x="35.03" y="26.03"/><use href="#qm" x="36.03" y="26.03"/><use href="#qm" x="5.03" y="27.03"/><use href="#qm" x="6.03" y="27.03"/><use href="#qm" x="11.03" y="27.03"/><use href="#qm" x="14.03" y="27.03"/><use href="#qm" x="15.03" y="27.03"/><use href="#qm" x="16.03" y="27.03"/><use href="#qm" x="19.03" y="27.03"/><use href="#qm" x="22.03" y="27.03"/><use href="#qm" x="24.03" y="27.03"/><use href="#qm" x="26.03" y="27.03"/><use href="#qm" x="28.03" y="27.03"/><use href="#qm" x="31.03" y="27.03"/><use href="#qm" x="32.03" y="27.03"/><use href="#qm" x="4.03" y="28.03"/><use href="#qm" x="6.03" y="28.03"/><use href="#qm" x="8.03" y="28.03"/><use href="#qm" x="9.03" y="28.03"/><use href="#qm" x="10.03" y="28.03"/><use href="#qm" x="13.03" y="28.03"/><use href="#qm" x="17.03" y="28.03"/><use href="#qm" x="19.03" y="28.03"/><use href="#qm" x="21.03" y="28.03"/><use href="#qm" x="22.03" y="28.03"/><use href="#qm" x="23.03" y="28.03"/><use href="#qm" x="28.03" y="28.03"/><use href="#qm" x="29.03" y="28.03"/><use href="#qm" x="30.03" y="28.03"/><use href="#qm" x="31.03" y="28.03"/><use href="#qm" x="32.03" y="28.03"/><use href="#qm" x="33.03" y="28.03"/><use href="#qm" x="36.03" y="28.03"/><use href="#qm" x="15.03" y="29.03"/><use href="#qm" x="16.03" y="29.03"/><use href="#qm" x="17.03" y="29.03"/><use href="#qm" x="18.03" y="29.03"/><use href="#qm" x="19.03" y="29.03"/><use href="#qm" x="20.03" y="29.03"/><use href="#qm" x="21.03" y="29.03"/><use href="#qm" x="22.03" y="29.03"/><use href="#qm" x="23.03" y="29.03"/><use href="#qm" x="25.03" y="29.03"/><use href="#qm" x="28.03" y="29.03"/><use href="#qm" x="32.03" y="29.03"/><use href="#qm" x="33.03" y="29.03"/><use href="#qm" x="13.03" y="30.03"/><use href="#qm" x="14.03" y="30.03"/><use href="#qm" x="16.03" y="30.03"/><use href="#qm" x="17.03" y="30.03"/><use href="#qm" x="23.03" y="30.03"/><use href="#qm" x="24.03" y="30.03"/><use href="#qm" x="26.03" y="30.03"/><use href="#qm" x="27.03" y="30.03"/><use href="#qm" x="28.03" y="30.03"/><use href="#qm" x="30.03" y="30.03"/><use href="#qm" x="32.03" y="30.03"/><use href="#qm" x="35.03" y="30.03"/><use href="#qm" x="12.03" y="31.03"/><use href="#qm" x="14.03" y="31.03"/><use href="#qm" x="16.03" y="31.03"/><use href="#qm" x="17.03" y="31.03"/><use href="#qm" x="18.03" y="31.03"/><use href="#qm" x="19.03" y="31.03"/><use href="#qm" x="21.03" y="31.03"/><use href="#qm" x="23.03" y="31.03"/><use href="#qm" x="24.03" y="31.03"/><use href="#qm" x="25.03" y="31.03"/><use href="#qm" x="26.03" y="31.03"/><use href="#qm" x="27.03" y="31.03"/><use href="#qm" x="28.03" y="31.03"/><use href="#qm" x="32.03" y="31.03"/><use href="#qm" x="33.03" y="31.03"/><use href="#qm" x="34.03" y="31.03"/><use href="#qm" x="13.03" y="32.03"/><use href="#qm" x="14.03" y="32.03"/><use href="#qm" x="17.03" y="32.03"/><use href="#qm" x="19.03" y="32.03"/><use href="#qm" x="20.03" y="32.03"/><use href="#qm" x="21.03" y="32.03"/><use href="#qm" x="24.03" y="32.03"/><use href="#qm" x="26.03" y="32.03"/><use href="#qm" x="27.03" y="32.03"/><use href="#qm" x="28.03" y="32.03"/><use href="#qm" x="29.03" y="32.03"/><use href="#qm" x="30.03" y="32.03"/><use href="#qm" x="31.03" y="32.03"/><use href="#qm" x="32.03" y="32.03"/><use href="#qm" x="34.03" y="32.03"/><use href="#qm" x="35.03" y="32.03"/><use href="#qm" x="12.03" y="33.03"/><use href="#qm" x="15.03" y="33.03"/><use href="#qm" x="16.03" y="33.03"/><use href="#qm" x="18.03" y="33.03"/><use href="#qm" x="22.03" y="33.03"/><use href="#qm" x="23.03" y="33.03"/><use href="#qm" x="25.03" y="33.03"/><use href="#qm" x="26.03" y="33.03"/><use href="#qm" x="27.03" y="33.03"/><use href="#qm" x="31.03" y="33.03"/><use href="#qm" x="35.03" y="33.03"/><use href="#qm" x="36.03" y="33.03"/><use href="#qm" x="12.03" y="34.03"/><use href="#qm" x="13.03" y="34.03"/><use href="#qm" x="15.03" y="34.03"/><use href="#qm" x="16.03" y="34.03"/><use href="#qm" x="21.03" y="34.03"/><use href="#qm" x="24.03" y="34.03"/><use href="#qm" x="26.03" y="34.03"/><use href="#qm" x="28.03" y="34.03"/><use href="#qm" x="30.03" y="34.03"/><use href="#qm" x="31.03" y="34.03"/><use href="#qm" x="12.03" y="35.03"/><use href="#qm" x="13.03" y="35.03"/><use href="#qm" x="14.03" y="35.03"/><use href="#qm" x="17.03" y="35.03"/><use href="#qm" x="20.03" y="35.03"/><use href="#qm" x="21.03" y="35.03"/><use href="#qm" x="24.03" y="35.03"/><use href="#qm" x="27.03" y="35.03"/><use href="#qm" x="31.03" y="35.03"/><use href="#qm" x="32.03" y="35.03"/><use href="#qm" x="33.03" y="35.03"/><use href="#qm" x="36.03" y="35.03"/><use href="#qm" x="13.03" y="36.03"/><use href="#qm" x="14.03" y="36.03"/><use href="#qm" x="15.03" y="36.03"/><use href="#qm" x="19.03" y="36.03"/><use href="#qm" x="20.03" y="36.03"/><use href="#qm" x="21.03" y="36.03"/><use href="#qm" x="22.03" y="36.03"/><use href="#qm" x="23.03" y="36.03"/><use href="#qm" x="25.03" y="36.03"/><use href="#qm" x="27.03" y="36.03"/><use href="#qm" x="29.03" y="36.03"/><use href="#qm" x="32.03" y="36.03"/><use href="#qm" x="33.03" y="36.03"/><use href="#qm" x="34.03" y="36.03"/></g></svg>
+              </div>
+            </div>
+            <p class="qr-card__caption">Scan with your phone camera for Google Maps</p>
+            <div class="qr-card__actions">
+              <a class="btn btn--primary btn--sm" id="qr-open-link" href="https://maps.app.goo.gl/jds25HbtxD7WqfcYA" target="_blank" rel="noopener noreferrer">Open link</a>
+            </div>
+          </div>
+        </div>
+
+        <dl id="transit-list" class="editorial-list editorial-list--dl reveal"></dl>
+
+        <div class="contacts-block reveal">
+          <h3 class="contacts-block__title">Local contacts</h3>
+          <ul id="contacts-list" class="contacts-grid"></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-band" aria-hidden="true">
+      <svg class="wavy-divider"><use href="#wavy-divider"/></svg>
+    </div>
+
+    <!-- ================================================================
+         6. PHOTO GALLERY & GUEST UPLOADS
+         ================================================================ -->
+    <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="chapter-label">Chapter 04 · Keepsakes</p>
+          <h2 id="gallery-title" class="section-title">Our story, in pictures</h2>
+          <p class="section-lead">Swipe to browse. Tap the centre painting to enlarge it, or press play to hear its song.</p>
+        </div>
+
+        <div class="album-rail" role="group" aria-label="Wedding album" aria-roledescription="carousel">
+          <div class="album-covers">
+            <button type="button" class="gallery-tile" data-track="USUAN1700006" data-song="Hidden Wonders"
+              data-video="BddP6PYo2gs" data-hit="Kesariya" data-film="Brahmāstra" aria-label="View painting: The Palace by the Lotus Pond">
+              <img src="assets/art/palace.webp" alt="Watercolour painting of the wedding palace by a lotus pond" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">The Palace</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1900019" data-song="Lotus"
+              data-video="Eg0_lQqJccc" data-hit="Apsara Aali" data-film="Natarang" aria-label="View painting: Turmeric and Silk">
+              <img src="assets/art/turmeric.webp" alt="Close-up painting of swirled golden turmeric in an engraved brass platter on crimson silk" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Turmeric &amp; Silk</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400049" data-song="Vadodora"
+              data-video="crrHSFnM3ic" data-hit="London Thumakda" data-film="Queen" aria-label="View painting: Phoolon Ki Haldi">
+              <img src="assets/art/haldi.webp" alt="Painting of marigold arches and turmeric platter for Haldi" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Phoolon Ki Haldi</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN2100001" data-song="Guzheng City"
+              data-video="tlZO7G-D0mg" data-hit="Jashn-E-Bahaaraa" data-film="Jodhaa Akbar" aria-label="View painting: Marigold and Jasmine Garlands">
+              <img src="assets/art/marigold-strands.webp" alt="Painting of hanging marigold and jasmine flower garlands with falling petals before a chandelier hall" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Marigold &amp; Jasmine</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400018" data-song="Jalandhar"
+              data-video="LSGpwnSvpDo" data-hit="Mehndi Hai Rachnewali" data-film="Zubeidaa" aria-label="View painting: Mehendi">
+              <img src="assets/art/mehendi.webp" alt="Painting of henna-adorned palms over warm marigold wash" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Mehendi</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400050" data-song="Vadodora Chill Mix"
+              data-video="jCEdTq3j-0U" data-hit="Gallan Goodiyaan" data-film="Dil Dhadakne Do" aria-label="View painting: Chaak and Bhaat">
+              <img src="assets/art/chaak-bhaat-hall.webp" alt="Painting of the sunlit palace corridor with a brass Chaak and Bhaat platter of silk sarees, marigolds, bangles, coconut, and brass kalash" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Chaak &amp; Bhaat</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400017" data-song="Reawakening"
+              data-video="Dm6YRJHy64c" data-hit="Raataan Lambiyan" data-film="Shershaah" aria-label="View painting: Evening Diyas">
+              <img src="assets/art/diya-close.webp" alt="Close-up painting of a glowing ornate brass diya lamp lined along a stone parapet beneath marigold garlands" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Evening Diyas</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400003" data-song="Dhaka"
+              data-video="MbWpPuuU1Vc" data-hit="Bole Chudiyan" data-film="Kabhi Khushi Kabhie Gham" aria-label="View painting: Borchoti at Dusk">
+              <img src="assets/art/borchoti.webp" alt="Painting of sunset poolside gazebo for Borchoti" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Borchoti</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1100708" data-song="Finding the Balance"
+              data-video="Cu3QpWEfqgg" data-hit="Tenu Leke" data-film="Salaam-E-Ishq" aria-label="View painting: The Baraat">
+              <img src="assets/art/baraat.webp" alt="Painting of the decorated white mare and dhol drums for the Baraat" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Baraat</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1100682" data-song="Eastern Thought"
+              data-video="ptMw5llgfOs" data-hit="Din Shagna Da" data-film="Phillauri" aria-label="View painting: The Toran and Mandap">
+              <img src="assets/art/garland-mandap.webp" alt="Painting framing the lakeside floral mandap through a garland of marigolds and mango leaves" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">The Toran</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1100044" data-song="There is Romance"
+              data-video="bd3NoWtEq2c" data-hit="Kudmayi" data-film="Rocky Aur Rani Kii Prem Kahaani" aria-label="View painting: The Wedding Mandap">
+              <img src="assets/art/wedding.webp" alt="Painting of bride and groom walking towards the lakeside mandap" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">The Wedding</span>
+            </button>
+            <button type="button" class="gallery-tile" data-track="USUAN1400053" data-song="Naraina"
+              data-video="4WRJHbL4dAk" data-hit="Kala Chashma" data-film="Baar Baar Dekho" aria-label="View painting: Evening Party">
+              <img src="assets/art/party.webp" alt="Painting of fireworks over the night poolside gazebo for the wedding party" width="900" height="1600" loading="lazy" decoding="async">
+              <span class="gallery-tile__caption">Let's Party!</span>
+            </button>
+          </div>
+          <div class="album-caption" aria-live="polite" aria-atomic="true">
+            <h3 id="album-title"></h3>
+            <p id="album-song"></p>
+          </div>
+          <div class="album-controls">
+            <button type="button" class="album-arrow" id="album-prev" aria-label="Previous painting">‹</button>
+            <div class="album-ticks" aria-hidden="true"></div>
+            <button type="button" id="album-play" aria-label="Play song">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                <path class="play-symbol" d="M6 3 21 12 6 21Z"/>
+                <path class="pause-symbol" d="M5 4h5v16H5zm9 0h5v16h-5z"/>
+              </svg>
+            </button>
+            <div class="album-ticks" aria-hidden="true"></div>
+            <button type="button" class="album-arrow" id="album-next" aria-label="Next painting">›</button>
+          </div>
+          <p id="album-status" role="status"></p>
+          <p class="album-credit" id="album-instrumental-credit" hidden>Music by <a id="album-source" href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener noreferrer">Kevin MacLeod</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+          <p class="album-credit" id="album-film-credit" hidden>From <a id="album-film" target="_blank" rel="noopener noreferrer"></a></p>
+        </div>
+
+        <!-- Part (b): Guest photo/video upload card -->
+        <div class="upload-card ornate-frame reveal">
+          <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+          <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+
+          <svg class="lotus-mark" aria-hidden="true"><use href="#lotus-mark"/></svg>
+          <h3 class="upload-card__title">Share your photos and videos</h3>
+          <p class="upload-card__note" data-bind="driveUploadNote">Drop your favourite photos and short videos from the celebrations straight into our shared album.</p>
+          <div id="drive-upload-wrap">
+            <a id="drive-upload-btn" class="btn btn--primary btn--large" href="#gallery" target="_blank" rel="noopener noreferrer">Open shared Drive album</a>
+          </div>
+          <p id="drive-upload-helper" class="helper-note" hidden>The upload folder link will be enabled here closer to March 2027.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       7. FOOTER
+       ================================================================ -->
+  <footer class="site-footer" aria-label="Closing note">
+    <div class="site-footer__scene">
+      <picture>
+        <source media="(min-width: 700px)" srcset="assets/art/terrace-night.webp" width="1774" height="887">
+        <img src="assets/art/terrace-night-portrait.webp" width="900" height="1200"
+          alt="The newlyweds watch fireworks over a palace lake from a terrace lit by diyas."
+          loading="lazy" decoding="async">
+      </picture>
+      <picture class="site-footer__foliage site-footer__foliage--left" aria-hidden="true">
+        <source media="(min-width: 700px)" srcset="assets/art/footer-flowers-left.webp" width="1774" height="887">
+        <img src="assets/art/footer-flowers-left-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+      </picture>
+      <picture class="site-footer__foliage site-footer__foliage--right" aria-hidden="true">
+        <source media="(min-width: 700px)" srcset="assets/art/footer-flowers-right.webp" width="1774" height="887">
+        <img src="assets/art/footer-flowers-right-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+      </picture>
+      <canvas class="footer-fx" aria-hidden="true"></canvas>
+      <p class="site-footer__family">Bhargava's &amp; Tayade's Family <span aria-hidden="true">♥</span></p>
+      <p class="site-footer__names">
+        <span data-bind="groom">Mohit</span>
+        <span class="site-footer__amp">&amp;</span>
+        <span data-bind="bride">Anushree</span>
+      </p>
+      <p class="site-footer__party">Let's partyyyyyyy!!!!!</p>
+    </div>
+    <div class="site-footer__details">
+      <p data-bind="footerCheckout">Check-out 8 March 2027, 10:00 AM</p>
+      <a class="site-footer__top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="page-controls">
+    <button type="button" id="music-toggle" aria-label="Background music" aria-pressed="false" title="Play background music" hidden>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 5 6 9H2v6h4l5 4V5Z"/>
+        <g class="music-on">
+          <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+          <path d="M18.8 5.8a9 9 0 0 1 0 12.4"/>
+        </g>
+        <path class="music-off" d="m22 9-6 6m0-6 6 6"/>
+      </svg>
+    </button>
+    <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="theme-moon" d="M20.9 13.4A9 9 0 1 1 10.6 3.1a7.5 7.5 0 0 0 10.3 10.3Z"/>
+        <g class="theme-sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </g>
+      </svg>
+    </button>
+    <button type="button" id="contents-toggle" class="contents-fab" aria-haspopup="dialog"
+      aria-expanded="false" aria-controls="contents-drawer">
+      Contents
+    </button>
+  </div>
+
+  <audio id="bg-audio" src="assets/music/bg-mountain.mp3" autoplay loop preload="auto" aria-hidden="true"></audio>
+
+  <!-- Contents Index Drawer -->
+  <div id="contents-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="contents-title" hidden>
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <div class="drawer__panel ornate-frame">
+      <svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+      <svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+      <div class="drawer__head">
+        <p class="chapter-label" id="contents-title">Contents</p>
+        <button type="button" class="icon-btn" data-close-drawer aria-label="Close contents menu">×</button>
+      </div>
+      <nav aria-label="Invitation sections">
+        <ol class="drawer__list">
+          <li><a href="#top" data-drawer-link><span class="drawer__num">01</span><span class="drawer__label">Cover &amp; Cards</span></a></li>
+          <li><a href="#schedule" data-drawer-link><span class="drawer__num">02</span><span class="drawer__label">Our days</span></a></li>
+          <li><a href="#rsvp" data-drawer-link><span class="drawer__num">03</span><span class="drawer__label">RSVP · Save us a seat</span></a></li>
+          <li><a href="#dress-code" data-drawer-link><span class="drawer__num">04</span><span class="drawer__label">Dress code</span></a></li>
+          <li><a href="#travel" data-drawer-link><span class="drawer__num">05</span><span class="drawer__label">Maps &amp; transit</span></a></li>
+          <li><a href="#gallery" data-drawer-link><span class="drawer__num">06</span><span class="drawer__label">Photo gallery &amp; uploads</span></a></li>
+        </ol>
+      </nav>
+      <p class="drawer__foot">Mohit &amp; Anushree · 6–7 March 2027</p>
+    </div>
+  </div>
+
+  <!-- Soft Lightbox Dialog -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__close" data-close-lightbox aria-label="Close image viewer">×</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" data-lightbox-prev aria-label="Previous painting">‹</button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="" alt="" width="900" height="1600" decoding="async">
+        <figcaption id="lightbox-caption" class="lightbox__caption"></figcaption>
+      </figure>
+      <p id="lightbox-counter" class="lightbox__counter" aria-live="polite"></p>
+      <audio id="album-audio" preload="none" controls aria-label="Painting soundtrack"></audio>
+      <button type="button" class="lightbox__nav lightbox__nav--next" data-lightbox-next aria-label="Next painting">›</button>
+    </div>
+  </div>
+</body>
+</html>

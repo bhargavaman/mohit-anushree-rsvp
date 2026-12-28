@@ -1,4 +1,6 @@
 /* Mohit & Anushree · Wedding Invitation & RSVP (vanilla JS, works offline over file://) */
+import "../../site.config.js";
+
 (function () {
   "use strict";
 
@@ -203,7 +205,7 @@
     var deck = $("[data-card-deck]");
     if (!deck) return;
     var cards = $$(".play-card", deck);
-    var flipSound = new Audio("assets/cards/flip.mp3");
+    var flipSound = new Audio("/assets/cards/flip.mp3");
 
     function setFlip(card, up) {
       card.classList.toggle("is-flipped", up);
@@ -533,7 +535,7 @@
 
     function trackUrl(tile) {
       var data = tile.dataset;
-      return "assets/music/" + (hits ? "hits/" + data.video : data.track) + ".mp3";
+      return "/assets/music/" + (hits ? "hits/" + data.video : data.track) + ".mp3";
     }
     function prefetchUrl(url) {
       if (!galleryWarm || prefetched[url] || !/^https?:/i.test(window.location.protocol)) return;

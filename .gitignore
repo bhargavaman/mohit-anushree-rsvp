@@ -1,2 +1,7 @@
 .wrangler/
 agy-run.log
+.vercel
+.env*
+node_modules/
+dist/
+.astro/

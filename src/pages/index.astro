@@ -1,3 +1,6 @@
+---
+import "../styles.css";
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#f3e6c8">
-  <script>
+  <script is:inline>
     // Apply the guest's preference before the first paint.
     (function () {
       var theme;
@@ -23,13 +26,13 @@
   <meta property="og:title" content="Mohit &amp; Anushree · 6–7 March 2027">
   <meta property="og:description" content="Mohit and Anushree are getting married in Ujjain on 6–7 March 2027. Here is the schedule, travel guide, dress guide and RSVP card.">
 
-  <!-- Preload the local display & editorial serif fonts (no crossorigin so file:// stays error-free) -->
-  <link rel="preload" href="assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2">
-  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2">
+  <!-- Preload the local display & editorial serif fonts -->
+  <link rel="preload" href="/assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.config.js" defer></script>
-  <script src="app.js" defer></script>
+  <script>
+    import "../scripts/app.js";
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to invitation</a>
@@ -90,9 +93,9 @@
       <!-- Full-bleed palace painting dissolving into cream paper (4K 16:9 on desktop, 1440x2560 on mobile) -->
       <div class="hero__backdrop">
         <picture>
-          <source media="(min-width: 700px)" srcset="assets/art/palace-hero-4k.webp" type="image/webp" width="3840" height="2160">
+          <source media="(min-width: 700px)" srcset="/assets/art/palace-hero-4k.webp" type="image/webp" width="3840" height="2160">
           <img
-            src="assets/art/palace-hero.webp"
+            src="/assets/art/palace-hero.webp"
             alt="Watercolour painting of a sunlit cream palace mirrored in a lotus pond with floating diyas"
             width="1440"
             height="2560"
@@ -143,7 +146,7 @@
             <span class="play-card__inner">
               <span class="play-card__face play-card__face--back">
                 <img
-                  src="assets/cards/back-shiv-parvati.webp"
+                  src="/assets/cards/back-shiv-parvati.webp"
                   alt=""
                   width="1024"
                   height="1536"
@@ -153,7 +156,7 @@
               </span>
               <span class="play-card__face play-card__face--front">
                 <img
-                  src="assets/cards/queen.webp"
+                  src="/assets/cards/queen.webp"
                   alt="Illustrated Queen of Hearts playing card featuring Anushree"
                   width="1039"
                   height="1514"
@@ -175,7 +178,7 @@
             <span class="play-card__inner">
               <span class="play-card__face play-card__face--back">
                 <img
-                  src="assets/cards/back-shiv-parvati.webp"
+                  src="/assets/cards/back-shiv-parvati.webp"
                   alt=""
                   width="1024"
                   height="1536"
@@ -185,7 +188,7 @@
               </span>
               <span class="play-card__face play-card__face--front">
                 <img
-                  src="assets/cards/venue.webp"
+                  src="/assets/cards/venue.webp"
                   alt="Illustrated playing card featuring the wedding palace reflected in a lotus pond"
                   width="1039"
                   height="1514"
@@ -207,7 +210,7 @@
             <span class="play-card__inner">
               <span class="play-card__face play-card__face--back">
                 <img
-                  src="assets/cards/back-shiv-parvati.webp"
+                  src="/assets/cards/back-shiv-parvati.webp"
                   alt=""
                   width="1024"
                   height="1536"
@@ -217,7 +220,7 @@
               </span>
               <span class="play-card__face play-card__face--front">
                 <img
-                  src="assets/cards/king.webp"
+                  src="/assets/cards/king.webp"
                   alt="Illustrated King of Hearts playing card featuring Mohit"
                   width="1039"
                   height="1514"
@@ -276,7 +279,7 @@
           <article class="event-panel event-panel--haldi reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/haldi.webp"
+                src="/assets/art/haldi.webp"
                 alt="Arched palace courtyard adorned with marigolds and a brass platter of turmeric resting on a crimson bolster"
                 width="900"
                 height="1600"
@@ -300,7 +303,7 @@
           <article class="event-panel event-panel--mehendi reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/mehendi.webp"
+                src="/assets/art/mehendi.webp"
                 alt="Watercolour illustration of hands painted with intricate henna patterns and red alta circles over marigold wash"
                 width="900"
                 height="1600"
@@ -323,7 +326,7 @@
           <article class="event-panel event-panel--chaak reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/chaak-bhaat-hall.webp"
+                src="/assets/art/chaak-bhaat-hall.webp"
                 alt="Sunlit scalloped-arch palace corridor with a lotus-engraved brass Bhaat platter holding crimson and saffron silk sarees, marigold blooms, green bangles, coconut with betel leaves, and a brass kalash"
                 width="900"
                 height="1600"
@@ -347,7 +350,7 @@
           <article class="event-panel event-panel--borchoti reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/borchoti.webp"
+                src="/assets/art/borchoti.webp"
                 alt="Dusk gazebo beside a glowing pool lit with floating diyas, bolster cushions, and warm sunset clouds"
                 width="900"
                 height="1600"
@@ -390,7 +393,7 @@
           <article class="event-panel event-panel--baraat reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/baraat.webp"
+                src="/assets/art/baraat.webp"
                 alt="Ceremonial white mare in crimson and gold trappings standing beside twin dhol drums before a marigold-draped palace entrance"
                 width="900"
                 height="1600"
@@ -419,7 +422,7 @@
           <article class="event-panel event-panel--wedding reveal">
             <div class="event-panel__art">
               <img
-                src="assets/art/wedding.webp"
+                src="/assets/art/wedding.webp"
                 alt="Bride and groom walking hand in hand towards a floral carved mandap reflected across calm blue water"
                 width="900"
                 height="1600"
@@ -444,7 +447,7 @@
           <article class="event-panel event-panel--party reveal">
             <div class="event-panel__art event-panel__art--party">
               <img
-                src="assets/art/party.webp"
+                src="/assets/art/party.webp"
                 alt="Night sky lit by golden fireworks above an illuminated poolside gazebo with dholak and harmonium"
                 width="900"
                 height="1600"
@@ -740,7 +743,7 @@
               <div class="map-card__canvas" id="map-canvas">
                 <img
                   class="map-card__art"
-                  src="assets/art/venue-map.webp"
+                  src="/assets/art/venue-map.webp"
                   alt="Stylised map of Ujjain and the Shipra River generated with Terraink and OpenStreetMap data"
                   width="720"
                   height="960"
@@ -825,62 +828,62 @@
           <div class="album-covers">
             <button type="button" class="gallery-tile" data-track="USUAN1700006" data-song="Hidden Wonders"
               data-video="BddP6PYo2gs" data-hit="Kesariya" data-film="Brahmāstra" aria-label="View painting: The Palace by the Lotus Pond">
-              <img src="assets/art/palace.webp" alt="Watercolour painting of the wedding palace by a lotus pond" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/palace.webp" alt="Watercolour painting of the wedding palace by a lotus pond" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">The Palace</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1900019" data-song="Lotus"
               data-video="Eg0_lQqJccc" data-hit="Apsara Aali" data-film="Natarang" aria-label="View painting: Turmeric and Silk">
-              <img src="assets/art/turmeric.webp" alt="Close-up painting of swirled golden turmeric in an engraved brass platter on crimson silk" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/turmeric.webp" alt="Close-up painting of swirled golden turmeric in an engraved brass platter on crimson silk" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Turmeric &amp; Silk</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400049" data-song="Vadodora"
               data-video="crrHSFnM3ic" data-hit="London Thumakda" data-film="Queen" aria-label="View painting: Phoolon Ki Haldi">
-              <img src="assets/art/haldi.webp" alt="Painting of marigold arches and turmeric platter for Haldi" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/haldi.webp" alt="Painting of marigold arches and turmeric platter for Haldi" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Phoolon Ki Haldi</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN2100001" data-song="Guzheng City"
               data-video="tlZO7G-D0mg" data-hit="Jashn-E-Bahaaraa" data-film="Jodhaa Akbar" aria-label="View painting: Marigold and Jasmine Garlands">
-              <img src="assets/art/marigold-strands.webp" alt="Painting of hanging marigold and jasmine flower garlands with falling petals before a chandelier hall" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/marigold-strands.webp" alt="Painting of hanging marigold and jasmine flower garlands with falling petals before a chandelier hall" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Marigold &amp; Jasmine</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400018" data-song="Jalandhar"
               data-video="LSGpwnSvpDo" data-hit="Mehndi Hai Rachnewali" data-film="Zubeidaa" aria-label="View painting: Mehendi">
-              <img src="assets/art/mehendi.webp" alt="Painting of henna-adorned palms over warm marigold wash" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/mehendi.webp" alt="Painting of henna-adorned palms over warm marigold wash" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Mehendi</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400050" data-song="Vadodora Chill Mix"
               data-video="jCEdTq3j-0U" data-hit="Gallan Goodiyaan" data-film="Dil Dhadakne Do" aria-label="View painting: Chaak and Bhaat">
-              <img src="assets/art/chaak-bhaat-hall.webp" alt="Painting of the sunlit palace corridor with a brass Chaak and Bhaat platter of silk sarees, marigolds, bangles, coconut, and brass kalash" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/chaak-bhaat-hall.webp" alt="Painting of the sunlit palace corridor with a brass Chaak and Bhaat platter of silk sarees, marigolds, bangles, coconut, and brass kalash" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Chaak &amp; Bhaat</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400017" data-song="Reawakening"
               data-video="Dm6YRJHy64c" data-hit="Raataan Lambiyan" data-film="Shershaah" aria-label="View painting: Evening Diyas">
-              <img src="assets/art/diya-close.webp" alt="Close-up painting of a glowing ornate brass diya lamp lined along a stone parapet beneath marigold garlands" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/diya-close.webp" alt="Close-up painting of a glowing ornate brass diya lamp lined along a stone parapet beneath marigold garlands" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Evening Diyas</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400003" data-song="Dhaka"
               data-video="MbWpPuuU1Vc" data-hit="Bole Chudiyan" data-film="Kabhi Khushi Kabhie Gham" aria-label="View painting: Borchoti at Dusk">
-              <img src="assets/art/borchoti.webp" alt="Painting of sunset poolside gazebo for Borchoti" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/borchoti.webp" alt="Painting of sunset poolside gazebo for Borchoti" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Borchoti</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1100708" data-song="Finding the Balance"
               data-video="Cu3QpWEfqgg" data-hit="Tenu Leke" data-film="Salaam-E-Ishq" aria-label="View painting: The Baraat">
-              <img src="assets/art/baraat.webp" alt="Painting of the decorated white mare and dhol drums for the Baraat" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/baraat.webp" alt="Painting of the decorated white mare and dhol drums for the Baraat" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Baraat</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1100682" data-song="Eastern Thought"
               data-video="ptMw5llgfOs" data-hit="Din Shagna Da" data-film="Phillauri" aria-label="View painting: The Toran and Mandap">
-              <img src="assets/art/garland-mandap.webp" alt="Painting framing the lakeside floral mandap through a garland of marigolds and mango leaves" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/garland-mandap.webp" alt="Painting framing the lakeside floral mandap through a garland of marigolds and mango leaves" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">The Toran</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1100044" data-song="There is Romance"
               data-video="bd3NoWtEq2c" data-hit="Kudmayi" data-film="Rocky Aur Rani Kii Prem Kahaani" aria-label="View painting: The Wedding Mandap">
-              <img src="assets/art/wedding.webp" alt="Painting of bride and groom walking towards the lakeside mandap" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/wedding.webp" alt="Painting of bride and groom walking towards the lakeside mandap" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">The Wedding</span>
             </button>
             <button type="button" class="gallery-tile" data-track="USUAN1400053" data-song="Naraina"
               data-video="4WRJHbL4dAk" data-hit="Kala Chashma" data-film="Baar Baar Dekho" aria-label="View painting: Evening Party">
-              <img src="assets/art/party.webp" alt="Painting of fireworks over the night poolside gazebo for the wedding party" width="900" height="1600" loading="lazy" decoding="async">
+              <img src="/assets/art/party.webp" alt="Painting of fireworks over the night poolside gazebo for the wedding party" width="900" height="1600" loading="lazy" decoding="async">
               <span class="gallery-tile__caption">Let's Party!</span>
             </button>
           </div>
@@ -930,18 +933,18 @@
   <footer class="site-footer" aria-label="Closing note">
     <div class="site-footer__scene">
       <picture>
-        <source media="(min-width: 700px)" srcset="assets/art/terrace-night.webp" width="1774" height="887">
-        <img src="assets/art/terrace-night-portrait.webp" width="900" height="1200"
+        <source media="(min-width: 700px)" srcset="/assets/art/terrace-night.webp" width="1774" height="887">
+        <img src="/assets/art/terrace-night-portrait.webp" width="900" height="1200"
           alt="The newlyweds watch fireworks over a palace lake from a terrace lit by diyas."
           loading="lazy" decoding="async">
       </picture>
       <picture class="site-footer__foliage site-footer__foliage--left" aria-hidden="true">
-        <source media="(min-width: 700px)" srcset="assets/art/footer-flowers-left.webp" width="1774" height="887">
-        <img src="assets/art/footer-flowers-left-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+        <source media="(min-width: 700px)" srcset="/assets/art/footer-flowers-left.webp" width="1774" height="887">
+        <img src="/assets/art/footer-flowers-left-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
       </picture>
       <picture class="site-footer__foliage site-footer__foliage--right" aria-hidden="true">
-        <source media="(min-width: 700px)" srcset="assets/art/footer-flowers-right.webp" width="1774" height="887">
-        <img src="assets/art/footer-flowers-right-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
+        <source media="(min-width: 700px)" srcset="/assets/art/footer-flowers-right.webp" width="1774" height="887">
+        <img src="/assets/art/footer-flowers-right-portrait.webp" alt="" width="900" height="1200" loading="lazy" decoding="async">
       </picture>
       <canvas class="footer-fx" aria-hidden="true"></canvas>
       <p class="site-footer__family">Bhargava &amp; Tayade families <span aria-hidden="true">♥</span></p>
@@ -984,7 +987,7 @@
     </button>
   </div>
 
-  <audio id="bg-audio" src="assets/music/bg-mountain.mp3" autoplay loop preload="auto" aria-hidden="true"></audio>
+  <audio id="bg-audio" src="/assets/music/bg-mountain.mp3" autoplay loop preload="auto" aria-hidden="true"></audio>
 
   <!-- Contents Index Drawer -->
   <div id="contents-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="contents-title" hidden>

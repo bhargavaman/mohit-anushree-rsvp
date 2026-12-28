@@ -1,19 +1,19 @@
 # Mohit and Anushree wedding invitation
 
-This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 10:00 AM. It uses plain HTML, CSS, and JavaScript with no framework, no build step, no external font requests, and no analytics.
+This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 10:00 AM. It is an Astro static site built with bun, with no external font requests and no analytics.
 
 ## Files
 
-- `index.html` contains the cover, the schedule, the RSVP reply card, the dress code section, the venue map and travel section, the 12-painting gallery album, the footer, the Contents menu, and the lightbox.
-- `rsvp/index.html` redirects `/rsvp` to `#rsvp` on `index.html`.
-- `styles.css` defines the light and dark palettes and loads four local fonts from `assets/fonts/`: Pinyon Script, Cormorant Garamond, Bebas Neue, and Inter.
-- `app.js` binds values from `site.config.js`, flips the three cover playing cards, and saves the light or dark theme choice in `localStorage`. It also runs the Contents menu, RSVP validation and submission, the background clip and gallery album audio, the venue map zoom controls, and the footer scene.
-- `site.config.js` stores the editable names, dates, venue address, Google Maps links, contact numbers, dress code notes, Google Drive upload link, RSVP endpoint, and gallery soundtrack choice.
+- `src/pages/index.astro` contains the cover, the schedule, the RSVP reply card, the dress code section, the venue map and travel section, the 12-painting gallery album, the footer, the Contents menu, and the lightbox.
+- `src/pages/rsvp/index.astro` redirects `/rsvp` to `#rsvp` on the home page.
+- `src/styles.css` defines the light and dark palettes and loads four local fonts from `public/assets/fonts/`: Pinyon Script, Cormorant Garamond, Bebas Neue, and Inter.
+- `src/scripts/app.js` binds values from `site.config.js`, flips the three cover playing cards, and saves the light or dark theme choice in `localStorage`. It also runs the Contents menu, RSVP validation and submission, the background clip and gallery album audio, the venue map zoom controls, and the footer scene.
+- `site.config.js` stores the editable names, dates, venue address, Google Maps links, contact numbers, dress code notes, Google Drive upload link, RSVP endpoint, and gallery soundtrack choice. It is bundled into the site when Astro builds, so re-run the build or dev server after editing it.
 - `apps-script/Code.gs` and `apps-script/SETUP.md` define and explain the Google Apps Script web app that appends RSVP replies to a Google Sheet.
-- `_headers` sets HTTP cache headers for Cloudflare Pages.
-- `assets/art/` holds 22 WebP paintings.
-- `assets/cards/` holds the 3 playing-card fronts, the card back, and `flip.mp3`.
-- `assets/music/` holds the looping background clip `bg-mountain.mp3`, 12 Creative Commons instrumental MP3 files, and `assets/music/hits/` with 12 film song MP3 files.
+- `public/assets/art/` holds 22 WebP paintings.
+- `public/assets/cards/` holds the 3 playing-card fronts, the card back, and `flip.mp3`.
+- `public/assets/music/` holds the looping background clip `bg-mountain.mp3`, 12 Creative Commons instrumental MP3 files, and `public/assets/music/hits/` with 12 film song MP3 files.
+- `vercel.json` sets the Astro build and the HTTP cache headers for Vercel.
 - `CHECKLIST.md` lists the remaining `TODO` items in `site.config.js`.
 - `DECISIONS.md` records the layout choices for the footer and the theme toggle.
 
@@ -25,27 +25,21 @@ The RSVP endpoint in `site.config.js` is wired to a Google Apps Script web app U
 
 ## Preview locally
 
-Open `index.html` directly in Chrome, Safari, Edge, or Firefox. The cover card flip, the Contents menu, the light and dark theme toggle, the lightbox, the venue map zoom controls, and RSVP form validation work over `file://`.
+Install [bun](https://bun.sh), then run:
+
+```sh
+bun install
+bun run dev
+```
+
+Open the local URL Astro prints (usually `http://localhost:4321/`). Use `bun run build` to build the static site into `dist/` and `bun run preview` to serve that build locally. The cover card flip, the Contents menu, the light and dark theme toggle, the lightbox, the venue map zoom controls, and RSVP form validation all work in the built site.
 
 ## Music rights
 
-By default, `albumSoundtrack` in `site.config.js` is set to `"hits"`, which plays the 12 film songs in `assets/music/hits/`. The background clip `assets/music/bg-mountain.mp3` is a 30-second loop from The Mountain by Gorillaz. Public hosting rights for those recordings have not been verified. To use the Creative Commons Attribution 4.0 instrumentals instead, set `albumSoundtrack` to `"instrumentals"` in `site.config.js` and remove `assets/music/hits/` before publishing. See `assets/music/CREDITS.md` for the full track list and source links.
+By default, `albumSoundtrack` in `site.config.js` is set to `"hits"`, which plays the 12 film songs in `public/assets/music/hits/`. The background clip `public/assets/music/bg-mountain.mp3` is a 30-second loop from The Mountain by Gorillaz. Public hosting rights for those recordings have not been verified. To use the Creative Commons Attribution 4.0 instrumentals instead, set `albumSoundtrack` to `"instrumentals"` in `site.config.js` and remove `public/assets/music/hits/` before publishing. See `public/assets/music/CREDITS.md` for the full track list and source links.
 
 ## Publish the site
 
-Both `index.html` and `rsvp/index.html` set `<meta name="robots" content="noindex">` so search engines skip them.
+Both `/` and `/rsvp` set `<meta name="robots" content="noindex">` so search engines skip them.
 
-### Cloudflare Pages
-
-Connect this repository in Cloudflare Pages with no build command and `/` as the output directory. Cloudflare Pages reads `_headers` and applies those cache rules.
-
-### Netlify Drop
-
-Go to [app.netlify.com/drop](https://app.netlify.com/drop) and drop the repository folder onto the page. Netlify hosts the site at an HTTPS link.
-
-### GitHub Pages
-
-1. Open the repository on GitHub.
-2. Go to Settings, then Pages, then Build and deployment.
-3. Choose Deploy from a branch, select `main` and the root folder, and click Save.
-4. Open the published URL shown on the Pages screen after deployment finishes.
+This repository is linked to Vercel. Vercel reads `vercel.json` and builds the site with `bun run build`, serving `dist/`. The same `vercel.json` applies the cache rules for fonts, art, and music that used to live in `_headers`.

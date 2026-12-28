@@ -1,0 +1,54 @@
+---
+import "../styles.css";
+
+interface Props {
+  title: string;
+  description: string;
+  ogTitle?: string;
+  ogDescription?: string;
+}
+
+const { title, description, ogTitle = title, ogDescription = description } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f3e6c8">
+  <script is:inline>
+    // Apply the guest's preference before the first paint.
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem("invite-theme"); } catch (error) {}
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+        document.querySelector('meta[name="theme-color"]').content = "#10152b";
+      }
+    })();
+  </script>
+
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content={ogTitle}>
+  <meta property="og:description" content={ogDescription}>
+
+  <!-- Preload the local display & editorial serif fonts -->
+  <link rel="preload" href="/assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script>
+    import "../scripts/app.js";
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <!-- Subtle handmade paper grain overlay (inline SVG turbulence via CSS) -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <slot />
+</body>
+</html>

@@ -1,0 +1,26 @@
+---
+import CornerSet from "./CornerSet.astro";
+---
+
+<!-- Contents Index Drawer -->
+<div id="contents-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="contents-title" hidden>
+  <div class="drawer__backdrop" data-close-drawer></div>
+  <div class="drawer__panel ornate-frame">
+    <CornerSet bottom={false} />
+    <div class="drawer__head">
+      <p class="chapter-label" id="contents-title">Contents</p>
+      <button type="button" class="icon-btn" data-close-drawer aria-label="Close contents menu">×</button>
+    </div>
+    <nav aria-label="Invitation sections">
+      <ol class="drawer__list">
+        <li><a href="#top" data-drawer-link><span class="drawer__num">01</span><span class="drawer__label">Cover &amp; Cards</span></a></li>
+        <li><a href="#schedule" data-drawer-link><span class="drawer__num">02</span><span class="drawer__label">Schedule</span></a></li>
+        <li><a href="#rsvp" data-drawer-link><span class="drawer__num">03</span><span class="drawer__label">RSVP · Your reply</span></a></li>
+        <li><a href="#dress-code" data-drawer-link><span class="drawer__num">04</span><span class="drawer__label">Dress code</span></a></li>
+        <li><a href="#travel" data-drawer-link><span class="drawer__num">05</span><span class="drawer__label">Venue &amp; travel</span></a></li>
+        <li><a href="#gallery" data-drawer-link><span class="drawer__num">06</span><span class="drawer__label">Gallery &amp; uploads</span></a></li>
+      </ol>
+    </nav>
+    <p class="drawer__foot">Mohit &amp; Anushree · 6–7 March 2027</p>
+  </div>
+</div>

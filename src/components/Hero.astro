@@ -1,0 +1,168 @@
+<!-- ================================================================
+     1. HERO
+     ================================================================ -->
+<section id="top" class="hero" aria-label="Wedding invitation cover">
+  <!-- Floating petals (10 total, CSS-animated, paused when off-screen) -->
+  <div class="petals" data-petal-field aria-hidden="true">
+    <span class="petal petal--1"></span>
+    <span class="petal petal--2"></span>
+    <span class="petal petal--3"></span>
+    <span class="petal petal--4"></span>
+    <span class="petal petal--5"></span>
+    <span class="petal petal--6"></span>
+    <span class="petal petal--7"></span>
+    <span class="petal petal--8"></span>
+    <span class="petal petal--9"></span>
+    <span class="petal petal--10"></span>
+  </div>
+
+  <!-- Full-bleed palace painting dissolving into cream paper (4K 16:9 on desktop, 1440x2560 on mobile) -->
+  <div class="hero__backdrop">
+    <picture>
+      <source media="(min-width: 700px)" srcset="/assets/art/palace-hero-4k.webp" type="image/webp" width="3840" height="2160">
+      <img
+        src="/assets/art/palace-hero.webp"
+        alt="Watercolour painting of a sunlit cream palace mirrored in a lotus pond with floating diyas"
+        width="1440"
+        height="2560"
+        loading="eager"
+        decoding="sync"
+        fetchpriority="high"
+      >
+    </picture>
+    <div class="hero__veil" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__content container">
+    <!-- Rangbang-style editorial masthead strip -->
+    <header class="masthead">
+      <span class="masthead__item">Bhargava &amp; Tayade</span>
+      <span class="masthead__num" aria-hidden="true">06 · 07</span>
+      <span class="masthead__item" data-bind="mastheadShort">MAR 2027</span>
+    </header>
+
+    <div class="hero__title-lockup">
+      <p class="eyebrow">The wedding of</p>
+      <h1 class="hero__names">
+        <span data-bind="groom">Mohit</span>
+        <span class="hero__amp" aria-label="and">&amp;</span>
+        <span data-bind="bride">Anushree</span>
+      </h1>
+      <p class="hero__families">
+        <span data-bind="groomCity">Ujjain</span>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <span data-bind="brideCity">Mumbai</span>
+      </p>
+      <p class="hero__date" data-bind="heroDate">6 · 7 March 2027</p>
+      <p class="hero__venue-line">
+        <span data-bind="venueNameHero">Raj Vasa</span>
+      </p>
+    </div>
+
+    <!-- Playing-card deck flip reveal (Queen, Venue, King — never cropped or recoloured) -->
+    <div class="card-deck" data-card-deck aria-label="Three illustrated wedding playing cards. Select any card to flip it over.">
+      <button
+        type="button"
+        class="play-card play-card--queen"
+        data-card="queen"
+        data-card-title="Queen of Hearts card featuring Anushree"
+        aria-label="Queen of Hearts card featuring Anushree, face down. Press to flip."
+        aria-pressed="false"
+      >
+        <span class="play-card__inner">
+          <span class="play-card__face play-card__face--back">
+            <img
+              src="/assets/cards/back-shiv-parvati.webp"
+              alt=""
+              width="1024"
+              height="1536"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+          <span class="play-card__face play-card__face--front">
+            <img
+              src="/assets/cards/queen.webp"
+              alt="Illustrated Queen of Hearts playing card featuring Anushree"
+              width="1039"
+              height="1514"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+        </span>
+      </button>
+
+      <button
+        type="button"
+        class="play-card play-card--venue"
+        data-card="venue"
+        data-card-title="Venue playing card featuring the palace by the water"
+        aria-label="Venue playing card featuring the palace by the water, face down. Press to flip."
+        aria-pressed="false"
+      >
+        <span class="play-card__inner">
+          <span class="play-card__face play-card__face--back">
+            <img
+              src="/assets/cards/back-shiv-parvati.webp"
+              alt=""
+              width="1024"
+              height="1536"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+          <span class="play-card__face play-card__face--front">
+            <img
+              src="/assets/cards/venue.webp"
+              alt="Illustrated playing card featuring the wedding palace reflected in a lotus pond"
+              width="1039"
+              height="1514"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+        </span>
+      </button>
+
+      <button
+        type="button"
+        class="play-card play-card--king"
+        data-card="king"
+        data-card-title="King of Hearts card featuring Mohit"
+        aria-label="King of Hearts card featuring Mohit, face down. Press to flip."
+        aria-pressed="false"
+      >
+        <span class="play-card__inner">
+          <span class="play-card__face play-card__face--back">
+            <img
+              src="/assets/cards/back-shiv-parvati.webp"
+              alt=""
+              width="1024"
+              height="1536"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+          <span class="play-card__face play-card__face--front">
+            <img
+              src="/assets/cards/king.webp"
+              alt="Illustrated King of Hearts playing card featuring Mohit"
+              width="1039"
+              height="1514"
+              loading="eager"
+              decoding="async"
+            >
+          </span>
+        </span>
+      </button>
+    </div>
+
+    <p class="card-deck__hint">Tap a card to flip it</p>
+
+    <a class="hero__scroll" href="#schedule">
+      <span>See the schedule</span>
+      <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+    </a>
+  </div>
+</section>

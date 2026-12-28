@@ -1,0 +1,192 @@
+---
+import CornerSet from "./CornerSet.astro";
+---
+
+<!-- ================================================================
+     3. RSVP REPLY CARD
+     ================================================================ -->
+<section id="rsvp" class="section rsvp" aria-labelledby="rsvp-title">
+  <div class="container container--narrow">
+    <div class="reply-card reveal">
+      <CornerSet />
+
+      <!-- Top magazine strip matching reference -->
+      <div class="reply-card__masthead">
+        <span>Mohit &amp; Anushree</span>
+        <span class="reply-card__num" aria-hidden="true">03</span>
+        <span data-bind="mastheadShort">MAR 2027</span>
+      </div>
+
+      <p class="reply-card__eyebrow">Reply Card</p>
+      <h2 id="rsvp-title" class="reply-card__title">Let us know if you can come</h2>
+      <p class="reply-card__lead">It takes a minute. Your reply goes straight to our families.</p>
+
+      <!-- Detach perforation line -->
+      <div class="detach-line" aria-hidden="true">
+        <span class="detach-line__label">Detach and return</span>
+        <span class="detach-line__rule"></span>
+      </div>
+
+      <!-- Kindly reply + postage stamp badge -->
+      <div class="reply-card__top-row">
+        <div>
+          <h3 class="reply-card__subhead">Kindly reply</h3>
+          <p class="reply-card__deadline">
+            by <span data-bind="rsvpDeadlineFull">TODO: Wednesday, 10 February 2027</span>
+          </p>
+        </div>
+        <div class="stamp-badge" aria-label="RSVP reply-by date stamp">
+          <span class="stamp-badge__label">RSVP</span>
+          <span class="stamp-badge__day" data-bind="stampDay">10</span>
+          <span class="stamp-badge__month" data-bind="stampMonth">FEB</span>
+          <span class="stamp-badge__year" data-bind="stampYear">2027</span>
+        </div>
+      </div>
+
+      <!-- Preview mode banner (hidden once RSVP_ENDPOINT is set) -->
+      <div id="rsvp-preview-banner" class="notice-banner notice-banner--preview" hidden>
+        <strong>Preview mode:</strong> The Google Sheet link in <code>site.config.js</code> is still a placeholder. You can fill in the card and preview a reply here. Nothing is sent yet.
+      </div>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <!-- Honeypot field for bots (hidden visually and from assistive tech) -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="rsvp-website">Leave this field empty</label>
+          <input id="rsvp-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="rsvp-name">Your full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="rsvp-name" name="fullName" type="text" required autocomplete="name" placeholder="e.g. Rohan Sharma">
+          <p class="field__error" id="err-name" role="alert"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label class="field__label" for="rsvp-phone">Phone or WhatsApp <span class="req" aria-hidden="true">*</span></label>
+            <input id="rsvp-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98XXX XXXXX">
+            <p class="field__error" id="err-phone" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="rsvp-email">Email <span class="opt">(optional, for updates)</span></label>
+            <input id="rsvp-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+            <p class="field__error" id="err-email" role="alert"></p>
+          </div>
+        </div>
+
+        <fieldset class="field fieldset-choice">
+          <legend class="field__label">Will you be there? <span class="req" aria-hidden="true">*</span></legend>
+          <div class="choice-stack">
+            <label class="choice-card">
+              <input type="radio" name="attending" value="Joyfully accepts" required>
+              <span class="choice-card__dot" aria-hidden="true"></span>
+              <span class="choice-card__text">Joyfully accepts</span>
+            </label>
+            <label class="choice-card">
+              <input type="radio" name="attending" value="Regretfully declines" required>
+              <span class="choice-card__dot" aria-hidden="true"></span>
+              <span class="choice-card__text">Regretfully declines</span>
+            </label>
+          </div>
+          <p class="field__error" id="err-attending" role="alert"></p>
+        </fieldset>
+
+        <!-- Shown only when "Joyfully accepts" is selected -->
+        <div id="attending-details" class="attending-details" hidden>
+          <fieldset class="field">
+            <legend class="field__label">Which days will you join us? <span class="req" aria-hidden="true">*</span></legend>
+            <div id="rsvp-days-list" class="days-choice-grid"></div>
+            <p class="field__error" id="err-days" role="alert"></p>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="rsvp-guests">Guests including you <span class="req" aria-hidden="true">*</span></label>
+              <select id="rsvp-guests" name="guestCount">
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+                <option value="9">9 guests</option>
+                <option value="10">10 guests</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="rsvp-diet">Dietary needs <span class="opt">(optional)</span></label>
+              <input id="rsvp-diet" name="dietary" type="text" placeholder="e.g. Pure veg, Jain, allergies">
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="rsvp-others">Names of others in your party <span class="opt">(if more than one)</span></label>
+            <textarea id="rsvp-others" name="otherNames" rows="2" placeholder="One per line or separated by commas"></textarea>
+          </div>
+
+          <fieldset class="field fieldset-choice">
+            <legend class="field__label">Which family are you with? <span class="req" aria-hidden="true">*</span></legend>
+            <div class="choice-stack choice-stack--grid">
+              <label class="choice-card">
+                <input type="radio" name="side" value="Bhargava family and friends">
+                <span class="choice-card__dot" aria-hidden="true"></span>
+                <span class="choice-card__text">Bhargava family and friends</span>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="side" value="Tayade family and friends">
+                <span class="choice-card__dot" aria-hidden="true"></span>
+                <span class="choice-card__text">Tayade family and friends</span>
+              </label>
+            </div>
+            <p class="field__error" id="err-side" role="alert"></p>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="rsvp-arrival">Arrival day</label>
+              <select id="rsvp-arrival" name="arrivalDay">
+                <option value="">Choose a day</option>
+                <option value="Friday 5 March 2027">Friday 5 March 2027</option>
+                <option value="Saturday 6 March 2027 (morning)">Saturday 6 March 2027 (morning)</option>
+                <option value="Saturday 6 March 2027 (afternoon/evening)">Saturday 6 March 2027 (afternoon/evening)</option>
+                <option value="Sunday 7 March 2027">Sunday 7 March 2027</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="rsvp-departure">Departure day</label>
+              <select id="rsvp-departure" name="departureDay">
+                <option value="">Choose a day</option>
+                <option value="Saturday 6 March 2027">Saturday 6 March 2027</option>
+                <option value="Sunday 7 March 2027">Sunday 7 March 2027</option>
+                <option value="Monday 8 March 2027 (check-out 10:00 AM)">Monday 8 March 2027 (10:00 AM)</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="label-with-count">
+            <label class="field__label" for="rsvp-message">A message for the couple <span class="opt">(optional)</span></label>
+            <span class="char-count" id="msg-count">0 / 800</span>
+          </div>
+          <textarea id="rsvp-message" name="message" rows="3" maxlength="800" placeholder="Wishes, song requests, or a note for us"></textarea>
+        </div>
+
+        <div class="rsvp-actions">
+          <button id="rsvp-submit" type="submit" class="btn btn--primary">Send our reply</button>
+          <p class="rsvp-form__privacy">Your reply goes only to our families. No tracking, no cookies.</p>
+        </div>
+
+        <!-- Live status region for screen readers -->
+        <div id="rsvp-status" class="rsvp-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <!-- Success / Preview / Error states (managed by app.js) -->
+      <div id="rsvp-result" class="rsvp-result" hidden tabindex="-1" aria-live="polite"></div>
+    </div>
+  </div>
+</section>

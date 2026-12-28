@@ -65,7 +65,7 @@ window.SITE_CONFIG = {
     // Direct Google Maps directions link.
     directionsUrl: "https://maps.app.goo.gl/jds25HbtxD7WqfcYA",
 
-    // TODO: Update arrival, parking, and transit notes for guests.
+    // TODO: Update arrival, parking and transit notes for guests.
     arrivalNotes: "TODO: Check-in time, gate instructions, and welcome desk details.",
     parkingNotes: "TODO: On-site / valet parking details for guests driving in.",
     nearestAirport: "TODO: Nearest airport name and approximate drive time.",
@@ -93,49 +93,49 @@ window.SITE_CONFIG = {
 
   // 4. Dress Code (set dressCodeComingSoon to false once finalised)
   dressCodeComingSoon: true,
-  dressCodeComingSoonText: "Attire guidance and colour moods for both days will be shared here soon.",
-  dressCodeNote: "Suggested colour moods only — wear whatever makes you feel joyful and comfortable.",
+  dressCodeComingSoonText: "We'll share outfit ideas and colour suggestions for both days soon.",
+  dressCodeNote: "The colours are a guide. Wear what you like and feel comfortable in.",
   dressCodes: [
     {
       event: "Phoolon Ki Haldi",
       dayTime: "Saturday 6 March 2027 · 10:00 AM",
       mood: "Yellows, marigolds & soft pastels",
-      note: "TODO: Confirm dress guidance — light, breathable fabrics that do not mind a splash of haldi and petals.",
+      note: "TODO: Confirm dress guidance. Light, breathable clothes for haldi and petals.",
       swatches: ["#e9a23b", "#f6d379", "#fbf3df", "#d98a8f"]
     },
     {
       event: "Mehendi",
       dayTime: "Saturday 6 March 2027 · 11:30 AM",
-      mood: "Greens, brights & easy daytime prints",
-      note: "TODO: Confirm dress guidance — relaxed sleeves work best while your henna dries.",
+      mood: "Greens, bright colours & easy daytime prints",
+      note: "TODO: Confirm dress guidance. Loose sleeves help while your henna dries.",
       swatches: ["#7b8f49", "#4f6d34", "#e9a23b", "#d98a8f"]
     },
     {
       event: "Chaak & Bhaat",
       dayTime: "Saturday 6 March 2027 · 12:30 PM",
-      mood: "Warm traditional hues & comfortable ethnic wear",
-      note: "TODO: Confirm dress guidance — festive daytime attire for rituals, snacks, and lunch.",
+      mood: "Warm traditional colours & comfortable ethnic wear",
+      note: "TODO: Confirm dress guidance. Festive daytime wear for the rituals and lunch.",
       swatches: ["#b8862a", "#d6a84a", "#f3e6c8", "#a84448"]
     },
     {
       event: "Borchoti",
       dayTime: "Saturday 6 March 2027 · 5:00 PM",
-      mood: "Sunset tones, jewel accents & light evening layers",
-      note: "TODO: Confirm dress guidance — golden-hour warmth by the pool, dinner to follow.",
+      mood: "Sunset tones, jewel colours & light evening layers",
+      note: "TODO: Confirm dress guidance. Evening wear by the pool. Dinner follows.",
       swatches: ["#c95f4a", "#d98a8f", "#d6a84a", "#6a1b2d"]
     },
     {
       event: "Baraat & Wedding",
       dayTime: "Sunday 7 March 2027 · 8:30 AM – 1:00 PM",
       mood: "Rich traditional colours & celebratory silks",
-      note: "TODO: Confirm dress guidance — heritage weaves, bright dupattas, and comfortable footwear for the baraat.",
+      note: "TODO: Confirm dress guidance. Traditional weaves and bright dupattas. Wear comfortable shoes for the baraat.",
       swatches: ["#6a1b2d", "#b8862a", "#e9a23b", "#7b8f49"]
     },
     {
       event: "Just Married, Let's Party!",
       dayTime: "Sunday 7 March 2027 · from 7:00 PM",
       mood: "Festive evening glamour & sparkle",
-      note: "TODO: Confirm dress guidance — Indo-western, cocktail, or dressy ethnic ready for the dance floor.",
+      note: "TODO: Confirm dress guidance. Indo-western, cocktail, or dressy ethnic. Pick something you can dance in.",
       swatches: ["#232a5c", "#d6a84a", "#d98a8f", "#6a1b2d"]
     }
   ],
@@ -147,5 +147,5 @@ window.SITE_CONFIG = {
   ],
 
   // 6. Photo Upload Instructions
-  driveUploadNote: "Drop your favourite photos and short videos from the celebrations straight into our shared Drive folder."
+  driveUploadNote: "If you take photos or videos, please add your favourites to our shared Drive album."
 };

@@ -111,10 +111,10 @@
       if (isHttp(url)) { setExternalLink(node, url); return true; }
       setDisabledLink(node, fallback); return false;
     }
-    var mapsOk = bindLink($("#btn-maps"), v.googleMapsUrl, "Maps link coming soon");
+    var mapsOk = bindLink($("#btn-maps"), v.googleMapsUrl, "Map link coming soon");
     var dirOk = bindLink($("#btn-directions"), v.directionsUrl, "Directions coming soon");
-    bindLink($("#map-card-link"), v.googleMapsUrl, "Link coming soon");
-    bindLink($("#qr-open-link"), v.googleMapsUrl, "Link coming soon");
+    bindLink($("#map-card-link"), v.googleMapsUrl, "Map link coming soon");
+    bindLink($("#qr-open-link"), v.googleMapsUrl, "Map link coming soon");
     if ($("#maps-pending-note")) $("#maps-pending-note").hidden = mapsOk && dirOk;
 
     var transit = $("#transit-list");
@@ -178,7 +178,7 @@
       }
     }
 
-    var driveOk = bindLink($("#drive-upload-btn"), cfg.DRIVE_UPLOAD_URL, "Link coming soon");
+    var driveOk = bindLink($("#drive-upload-btn"), cfg.DRIVE_UPLOAD_URL, "Upload link coming soon");
     if ($("#drive-upload-helper")) $("#drive-upload-helper").hidden = driveOk;
 
     var daysWrap = $("#rsvp-days-list");
@@ -341,17 +341,17 @@
         setErr(k, msg, node);
         if (!first && node) first = node;
       }
-      if (data.fullName.length < 2) fail("name", "Please enter your full name.", $("#rsvp-name"));
-      if (data.phone.replace(/\D/g, "").length < 7) fail("phone", "Please enter a valid phone or WhatsApp number.", $("#rsvp-phone"));
-      if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) fail("email", "Check that email or leave it blank.", $("#rsvp-email"));
+      if (data.fullName.length < 2) fail("name", "Please tell us your full name.", $("#rsvp-name"));
+      if (data.phone.replace(/\D/g, "").length < 7) fail("phone", "Check your phone or WhatsApp number.", $("#rsvp-phone"));
+      if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) fail("email", "Check that email address, or leave it blank.", $("#rsvp-email"));
       if (!data.attending) {
-        fail("attending", "Please choose whether you can join us.", $('input[name="attending"]', form));
+        fail("attending", "Let us know if you can join us.", $('input[name="attending"]', form));
       } else if (data.attending === "Joyfully accepts") {
-        if (!data.days.length) fail("days", "Please select Day 1, Day 2, or both.", $('input[name="days"]', form));
-        if (!data.side) fail("side", "Please choose a family side.", $('input[name="side"]', form));
+        if (!data.days.length) fail("days", "Pick at least one day.", $('input[name="days"]', form));
+        if (!data.side) fail("side", "Choose which family you're with.", $('input[name="side"]', form));
       }
       if (count) {
-        status.textContent = count === 1 ? "Please check 1 highlighted detail above." : "Please check " + count + " highlighted details above.";
+        status.textContent = count === 1 ? "Check the highlighted detail above." : "Check the " + count + " highlighted details above.";
         if (first && first.focus) first.focus();
         return false;
       }
@@ -411,7 +411,7 @@
       clearErrs();
       var data = collect();
       if (data.website) {
-        showResult("Thank you, see you in March", "Your reply has been noted.", { hide: true });
+        showResult("Thank you", "We have your reply.", { hide: true });
         return;
       }
       if (!validate(data)) return;
@@ -421,7 +421,7 @@
         pa.appendChild(editBtn("Back to reply card"));
         showResult(
           "Preview mode only",
-          "Your reply looks complete, but nothing was sent because RSVP_ENDPOINT in site.config.js is still a placeholder. See apps-script/SETUP.md to connect your Sheet.",
+          "Your reply is complete, but nothing was sent. RSVP_ENDPOINT in site.config.js is still a placeholder. See apps-script/SETUP.md to connect your Google Sheet.",
           { summary: summaryBox(data), actions: pa, hide: true }
         );
         return;
@@ -444,10 +444,10 @@
           var acts = el("div", "rsvp-result__actions");
           acts.appendChild(editBtn("Send another reply"));
           showResult(
-            yes ? "Thank you, see you in March" : "Thank you for letting us know",
+            yes ? "See you in Ujjain" : "Thank you for letting us know",
             yes
-              ? "Your reply has reached the Bhargava and Tayade families. We cannot wait to celebrate with you!"
-              : "We will miss you in March — thank you for your warm wishes.",
+              ? "We have your reply. We can't wait to celebrate with you."
+              : "We'll miss you in March. Thank you for your warm wishes.",
             { summary: summaryBox(data), actions: acts, hide: true }
           );
           form.reset();
@@ -463,19 +463,19 @@
           retry.addEventListener("click", function () { result.hidden = true; btn.focus(); });
           acts.appendChild(retry);
 
-          var msg = "We could not send your reply just now. Please try again";
+          var msg = "Your reply didn't send. Try again";
           if (!isTodo(fb.whatsappDigits)) {
             var digits = String(fb.whatsappDigits).replace(/\D/g, "");
-            var text = encodeURIComponent("Hi! RSVP for Mohit & Anushree: " + data.fullName + " (" + data.phone + ") — " + data.attending);
+            var text = encodeURIComponent("Hi! RSVP for Mohit & Anushree: " + data.fullName + " (" + data.phone + "), " + data.attending);
             var wa = el("a", "btn btn--outline", "Send on WhatsApp");
             setExternalLink(wa, "https://wa.me/" + digits + "?text=" + text);
             acts.appendChild(wa);
-            msg += " or message us on WhatsApp.";
+            msg += ", or message us on WhatsApp.";
           } else {
-            msg += fb.displayPhone ? " or reach out at " + fb.displayPhone + "." : ".";
+            msg += fb.displayPhone ? ", or call " + fb.displayPhone + "." : ".";
           }
-          status.textContent = "Could not send reply. Please retry.";
-          showResult("Something slipped", msg, { actions: acts, error: true });
+          status.textContent = "Your reply didn't send. Please try again.";
+          showResult("Your reply didn't send", msg, { actions: acts, error: true });
         });
     });
   }
@@ -558,7 +558,7 @@
       clearWaiting();
       if (audio.error) audio.load();
       audio.play().catch(function (err) {
-        if (err.name !== "AbortError") status.textContent = "Could not play this song. Press play to retry.";
+        if (err.name !== "AbortError") status.textContent = "This song didn't play. Press play to try again.";
       });
     }
     function syncPlay() {

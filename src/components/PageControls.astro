@@ -1,0 +1,27 @@
+<div class="page-controls">
+  <button type="button" id="music-toggle" aria-label="Background music" aria-pressed="false" title="Play background music" hidden>
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M11 5 6 9H2v6h4l5 4V5Z"/>
+      <g class="music-on">
+        <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+        <path d="M18.8 5.8a9 9 0 0 1 0 12.4"/>
+      </g>
+      <path class="music-off" d="m22 9-6 6m0-6 6 6"/>
+    </svg>
+  </button>
+  <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path class="theme-moon" d="M20.9 13.4A9 9 0 1 1 10.6 3.1a7.5 7.5 0 0 0 10.3 10.3Z"/>
+      <g class="theme-sun">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </g>
+    </svg>
+  </button>
+  <button type="button" id="contents-toggle" class="contents-fab" aria-haspopup="dialog"
+    aria-expanded="false" aria-controls="contents-drawer">
+    Contents
+  </button>
+</div>
+
+<audio id="bg-audio" src="/assets/music/bg-mountain.mp3" autoplay loop preload="auto" aria-hidden="true"></audio>

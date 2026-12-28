@@ -1,0 +1,15 @@
+---
+interface Props {
+  bottom?: boolean;
+}
+
+const { bottom = true } = Astro.props;
+---
+<svg class="corner corner--tl" aria-hidden="true"><use href="#corner-motif"/></svg>
+<svg class="corner corner--tr" aria-hidden="true"><use href="#corner-motif"/></svg>
+{bottom && (
+  <>
+    <svg class="corner corner--bl" aria-hidden="true"><use href="#corner-motif"/></svg>
+    <svg class="corner corner--br" aria-hidden="true"><use href="#corner-motif"/></svg>
+  </>
+)}

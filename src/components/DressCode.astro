@@ -1,0 +1,25 @@
+---
+import CornerSet from "./CornerSet.astro";
+---
+
+<!-- ================================================================
+     4. DRESS CODE
+     ================================================================ -->
+<section id="dress-code" class="section dress-code" aria-labelledby="dress-title">
+  <div class="container container--narrow">
+    <div class="section-head reveal">
+      <p class="chapter-label">Chapter 02 · What to wear</p>
+      <h2 id="dress-title" class="section-title">Dress code</h2>
+      <p class="section-lead" data-bind="dressCodeNote">The colours are a guide. Wear what you like and feel comfortable in.</p>
+    </div>
+
+    <div id="dress-code-coming-soon" class="dress-soon-card ornate-frame reveal">
+      <CornerSet />
+      <svg class="lotus-mark" aria-hidden="true"><use href="#lotus-mark"/></svg>
+      <p class="dress-soon-card__title">Coming soon</p>
+      <p class="dress-soon-card__note" data-bind="dressCodeComingSoonText">We'll share outfit ideas and colour suggestions for both days soon.</p>
+    </div>
+
+    <ul id="dress-code-list" class="editorial-list reveal" aria-label="Dress code by event" hidden></ul>
+  </div>
+</section>

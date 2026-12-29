@@ -1,6 +1,6 @@
 # Mohit and Anushree wedding invitation
 
-This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 10:00 AM. It is an Astro static site built with bun, with no external font requests and no analytics.
+This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 8:00 AM. It is an Astro static site built with bun, with no external font requests and no analytics.
 
 ## Files
 
@@ -10,7 +10,7 @@ This repository holds the static wedding invitation and RSVP site for Mohit Bhar
 - `src/scripts/app.js` binds values from `site.config.js`, flips the three cover playing cards, and saves the light or dark theme choice in `localStorage`. It also runs the Contents menu, RSVP validation and submission, the background clip and gallery album audio, the venue map zoom controls, and the footer scene.
 - `site.config.js` stores the editable names, dates, venue address, Google Maps links, contact numbers, dress code notes, Google Drive upload link, RSVP endpoint, and gallery soundtrack choice. It is bundled into the site when Astro builds, so re-run the build or dev server after editing it.
 - `apps-script/Code.gs` and `apps-script/SETUP.md` define and explain the Google Apps Script web app that appends RSVP replies to a Google Sheet.
-- `public/assets/art/` holds 22 WebP paintings.
+- `public/assets/art/` holds 23 WebP paintings.
 - `public/assets/cards/` holds the 3 playing-card fronts, the card back, and `flip.mp3`.
 - `public/assets/music/` holds the looping background clip `bg-mountain.mp3`, 12 Creative Commons instrumental MP3 files, and `public/assets/music/hits/` with 12 film song MP3 files.
 - `vercel.json` sets the Astro build and the HTTP cache headers for Vercel.

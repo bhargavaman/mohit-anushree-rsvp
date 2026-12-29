@@ -5,7 +5,7 @@ You are building a small, artistic, mobile-first wedding website. Work ONLY insi
 ## What the site is
 One link that holds every guest detail, shared on WhatsApp. It continues the look of our invitation film: illustrated, warm, hand-painted, elegant, a little playful. It is NOT a template look. The reference the user liked is a "Rangbang" style wedding site: a single scrolling page with a magazine feel, large serif headings, thin rules, a "Reply card" RSVP form that looks like a detachable card, and a small floating "Contents" button. Borrow that structure, not its black-and-white look: ours is painted and warm.
 
-Couple: **Mohit** (groom, family from Ujjain) and **Anushree** (bride, family from Mumbai). Families: **Bhargava** (groom) and **Tayade** (bride). Dates: **Saturday 6 March 2027** and **Sunday 7 March 2027**; check-out is **Monday 8 March 2027, 10:00 AM**. Every date on the site says 2027.
+Couple: **Mohit** (groom, family from Ujjain) and **Anushree** (bride, family from Mumbai). Families: **Bhargava** (groom) and **Tayade** (bride). Dates: **Saturday 6 March 2027** and **Sunday 7 March 2027**; check-out is **Monday 8 March 2027, 8:00 AM**. Every date on the site says 2027.
 
 Hard content rules:
 - No Marathi (or any Devanagari) text anywhere. Names and words in English letters only.
@@ -16,26 +16,26 @@ Saturday 6 March 2027
 - Breakfast, 7:30 AM onwards
 - Haldi ("Phoolon Ki Haldi"), 10:00 AM onwards
 - Mehendi, 11:30 AM onwards
-- Chaak & Bhaat, 12:30 PM onwards (snacks and lunch)
-- Borchoti, 5:00 PM onwards (dinner to follow)
+- Chaak-Bhaat, 12:30 PM onwards (snacks and lunch)
+- Ghud-Chadhi, 4:00 PM onwards
+- Borchoti, 6:30 PM onwards
 
 Sunday 7 March 2027
 - Breakfast, 7:30 AM
 - Baraat, 8:30 AM
-- Groom's Swaagat, 9:00 AM
-- The Wedding: Mangalashtaka and main vidhi, 9:30 AM to 1:00 PM
+- The Wedding: Mangalashtaka & Vidhi, 10:30 AM to 1:00 PM
 - Just Married, Let's Party!, from 7:00 PM
 
-Monday 8 March 2027: Check-out 10:00 AM.
+Monday 8 March 2027: Breakfast/Check-out, 8:00 AM.
 
 ## Sections (single page, in this order, with a sticky "Contents" button that opens an index)
 1. **Hero**: full-bleed painting `assets/art/palace.webp`, "The Wedding Celebration of", "Mohit & Anushree", "6 · 7 March 2027". A deck of three playing cards (`assets/cards/queen.webp`, `king.webp`, `venue.webp`, backs `back-shiv-parvati.webp`) that flips to reveal on load, echoing the film (face-down card turns over, next card slides in). Use the cards exactly as supplied, never recolour or crop them.
-2. **Our days** (schedule): one painted panel per event using the art in `assets/art/` (haldi, mehendi, chaak-bhaat-hall, borchoti, baraat, wedding, party). Horizontal swipe on mobile or a vertical story, your choice, but it must feel crafted. Times in a clean Cinzel style.
+2. **Our days** (schedule): one painted panel per event using the art in `assets/art/` (haldi, mehendi, chaak-bhaat-hall, ghud-chadhi, borchoti, baraat, wedding, party). Horizontal swipe on mobile or a vertical story, your choice, but it must feel crafted. Times in a clean Cinzel style.
 3. **RSVP** ("Save us a seat"): a reply card, see below.
 4. **Dress code**: per event, short, friendly, editable in config. Suggest colour moods (for example haldi: yellows and pastels; mehendi: greens and brights; wedding: rich traditional colours; party: festive evening). The user will edit them.
 5. **Maps + transit**: venue name, address, "Open in Google Maps" button, "Directions" button, arrival notes, parking, nearest airport/railway station, local contact numbers, all from config placeholders. Embed nothing from Google; plain links only.
 6. **Photo gallery**: two parts. (a) "Our story, in pictures": a gallery of the painted artworks in `assets/art/` with a soft lightbox. (b) "Share your photos and videos": a big, friendly button that opens the public Google Drive upload folder from `DRIVE_UPLOAD_URL` in config (the user will paste the link), with one line of instructions for guests. If the URL is still the placeholder, show the button disabled with "Link coming soon".
-7. **Footer**: "Bhargava's & Tayade's Family ♥", "Let's partyyyyyyy!!!!!", "Check-out 8 March, 10:00 AM".
+7. **Footer**: "Bhargava's & Tayade's Family ♥", "Let's partyyyyyyy!!!!!", "Check-out 8 March, 8:00 AM".
 
 ## RSVP reply card (the heart of the site)
 Looks like a paper reply card with a dashed "Detach and return" line and a small stamped badge showing the reply-by date (from config). Fields:

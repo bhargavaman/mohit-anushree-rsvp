@@ -31,8 +31,8 @@ window.SITE_CONFIG = {
     mastheadShort: "MAR 2027",
     saturdayLabel: "Saturday 6 March 2027",
     sundayLabel: "Sunday 7 March 2027",
-    checkoutLine: "Check-out Monday 8 March 2027, 10:00 AM",
-    footerCheckout: "Check-out 8 March 2027, 10:00 AM",
+    checkoutLine: "Check-out Monday 8 March 2027, 8:00 AM",
+    footerCheckout: "Check-out 8 March 2027, 8:00 AM",
   },
 
   // TODO: Confirm your preferred RSVP reply-by date before sending.
@@ -114,17 +114,24 @@ window.SITE_CONFIG = {
       swatches: ["#7b8f49", "#4f6d34", "#e9a23b", "#d98a8f"],
     },
     {
-      event: "Chaak & Bhaat",
+      event: "Chaak-Bhaat",
       dayTime: "Saturday 6 March 2027 · 12:30 PM",
       mood: "Warm traditional colours & comfortable ethnic wear",
       note: "TODO: Confirm dress guidance. Festive daytime wear for the rituals and lunch.",
       swatches: ["#b8862a", "#d6a84a", "#f3e6c8", "#a84448"],
     },
     {
+      event: "Ghud-Chadhi",
+      dayTime: "Saturday 6 March 2027 · 4:00 PM",
+      mood: "Traditional festive colours & comfortable layers",
+      note: "TODO: Confirm dress guidance. Comfortable traditional wear for the ghud-chadhi ceremony.",
+      swatches: ["#6a1b2d", "#b8862a", "#e9a23b", "#f3e6c8"],
+    },
+    {
       event: "Borchoti",
-      dayTime: "Saturday 6 March 2027 · 5:00 PM",
+      dayTime: "Saturday 6 March 2027 · 6:30 PM",
       mood: "Sunset tones, jewel colours & light evening layers",
-      note: "TODO: Confirm dress guidance. Evening wear by the pool. Dinner follows.",
+      note: "TODO: Confirm dress guidance. Evening wear by the pool.",
       swatches: ["#c95f4a", "#d98a8f", "#d6a84a", "#6a1b2d"],
     },
     {
@@ -149,13 +156,13 @@ window.SITE_CONFIG = {
       id: "day-1",
       label: "Day 1",
       day: "Saturday 6 March 2027",
-      time: "Breakfast, Haldi, Mehendi, Chaak & Bhaat, Borchoti",
+      time: "Breakfast, Haldi, Mehendi, Chaak-Bhaat, Ghud-Chadhi, Borchoti",
     },
     {
       id: "day-2",
       label: "Day 2",
       day: "Sunday 7 March 2027",
-      time: "Breakfast, Baraat, Swaagat, Wedding & Party",
+      time: "Breakfast, Baraat, Wedding & Party",
     },
   ],
 

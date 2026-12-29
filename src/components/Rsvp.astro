@@ -18,30 +18,8 @@ import CornerSet from "./CornerSet.astro";
       </div>
 
       <p class="reply-card__eyebrow">Reply Card</p>
-      <h2 id="rsvp-title" class="reply-card__title">Let us know if you can come</h2>
-      <p class="reply-card__lead">It takes a minute. Your reply goes straight to our families.</p>
-
-      <!-- Detach perforation line -->
-      <div class="detach-line" aria-hidden="true">
-        <span class="detach-line__label">Detach and return</span>
-        <span class="detach-line__rule"></span>
-      </div>
-
-      <!-- Kindly reply + postage stamp badge -->
-      <div class="reply-card__top-row">
-        <div>
-          <h3 class="reply-card__subhead">Kindly reply</h3>
-          <p class="reply-card__deadline">
-            by <span data-bind="rsvpDeadlineFull">TODO: Wednesday, 10 February 2027</span>
-          </p>
-        </div>
-        <div class="stamp-badge" aria-label="RSVP reply-by date stamp">
-          <span class="stamp-badge__label">RSVP</span>
-          <span class="stamp-badge__day" data-bind="stampDay">10</span>
-          <span class="stamp-badge__month" data-bind="stampMonth">FEB</span>
-          <span class="stamp-badge__year" data-bind="stampYear">2027</span>
-        </div>
-      </div>
+      <h2 id="rsvp-title" class="reply-card__title">Tell us when you're coming!</h2>
+      <p class="reply-card__lead">It'll only take a minute.</p>
 
       <!-- Preview mode banner (hidden once RSVP_ENDPOINT is set) -->
       <div id="rsvp-preview-banner" class="notice-banner notice-banner--preview" hidden>
@@ -57,7 +35,7 @@ import CornerSet from "./CornerSet.astro";
 
         <div class="field">
           <label class="field__label" for="rsvp-name">Your full name <span class="req" aria-hidden="true">*</span></label>
-          <input id="rsvp-name" name="fullName" type="text" required autocomplete="name" placeholder="e.g. Rohan Sharma">
+          <input id="rsvp-name" name="fullName" type="text" required autocomplete="name" placeholder="">
           <p class="field__error" id="err-name" role="alert"></p>
         </div>
 
@@ -67,11 +45,6 @@ import CornerSet from "./CornerSet.astro";
             <input id="rsvp-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+91 98XXX XXXXX">
             <p class="field__error" id="err-phone" role="alert"></p>
           </div>
-          <div class="field">
-            <label class="field__label" for="rsvp-email">Email <span class="opt">(optional, for updates)</span></label>
-            <input id="rsvp-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
-            <p class="field__error" id="err-email" role="alert"></p>
-          </div>
         </div>
 
         <fieldset class="field fieldset-choice">
@@ -80,12 +53,7 @@ import CornerSet from "./CornerSet.astro";
             <label class="choice-card">
               <input type="radio" name="attending" value="Joyfully accepts" required>
               <span class="choice-card__dot" aria-hidden="true"></span>
-              <span class="choice-card__text">Joyfully accepts</span>
-            </label>
-            <label class="choice-card">
-              <input type="radio" name="attending" value="Regretfully declines" required>
-              <span class="choice-card__dot" aria-hidden="true"></span>
-              <span class="choice-card__text">Regretfully declines</span>
+              <span class="choice-card__text">Of Course!</span>
             </label>
           </div>
           <p class="field__error" id="err-attending" role="alert"></p>
@@ -161,7 +129,7 @@ import CornerSet from "./CornerSet.astro";
                 <option value="">Choose a day</option>
                 <option value="Saturday 6 March 2027">Saturday 6 March 2027</option>
                 <option value="Sunday 7 March 2027">Sunday 7 March 2027</option>
-                <option value="Monday 8 March 2027 (check-out 10:00 AM)">Monday 8 March 2027 (10:00 AM)</option>
+                <option value="Monday 8 March 2027 (check-out 8:00 AM)">Monday 8 March 2027 (8:00 AM)</option>
                 <option value="Not sure yet">Not sure yet</option>
               </select>
             </div>
@@ -173,12 +141,11 @@ import CornerSet from "./CornerSet.astro";
             <label class="field__label" for="rsvp-message">A message for the couple <span class="opt">(optional)</span></label>
             <span class="char-count" id="msg-count">0 / 800</span>
           </div>
-          <textarea id="rsvp-message" name="message" rows="3" maxlength="800" placeholder="Wishes, song requests, or a note for us"></textarea>
+          <textarea id="rsvp-message" name="message" rows="3" maxlength="800" placeholder="Wishes, special requests, or anything you'd like to let us know"></textarea>
         </div>
 
         <div class="rsvp-actions">
-          <button id="rsvp-submit" type="submit" class="btn btn--primary">Send our reply</button>
-          <p class="rsvp-form__privacy">Your reply goes only to our families. No tracking, no cookies.</p>
+          <button id="rsvp-submit" type="submit" class="btn btn--primary">Send</button>
         </div>
 
         <!-- Live status region for screen readers -->

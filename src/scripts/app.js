@@ -304,7 +304,7 @@ import "../../site.config.js";
         if (msg && box && box.id) node.setAttribute("aria-describedby", box.id);
       }
     }
-    var reqKeys = ["name", "phone", "email", "attending", "days", "side"];
+    var reqKeys = ["name", "phone", "attending", "days", "side"];
     function clearErrs() {
       reqKeys.forEach(function (k) { setErr(k, ""); });
       $$("[aria-invalid]", form).forEach(function (n) { n.removeAttribute("aria-invalid"); });
@@ -313,8 +313,9 @@ import "../../site.config.js";
     $$('input[name="attending"]', form).forEach(function (r) { r.addEventListener("change", syncAttending); });
     syncAttending();
     if (msgEl) { msgEl.addEventListener("input", syncCount); syncCount(); }
-    [["#rsvp-name", "name"], ["#rsvp-phone", "phone"], ["#rsvp-email", "email"]].forEach(function (p) {
-      $(p[0]).addEventListener("input", function () { setErr(p[1], "", this); });
+    [["#rsvp-name", "name"], ["#rsvp-phone", "phone"]].forEach(function (p) {
+      var input = $(p[0]);
+      if (input) input.addEventListener("input", function () { setErr(p[1], "", this); });
     });
     form.addEventListener("change", function (ev) {
       var n = ev.target && ev.target.name;
@@ -324,9 +325,9 @@ import "../../site.config.js";
     function collect() {
       var att = $('input[name="attending"]:checked', form), side = $('input[name="side"]:checked', form);
       var yes = !!(att && att.value === "Joyfully accepts");
-      var g = function (id) { return $(id).value.trim(); };
+      var g = function (id) { var node = $(id); return node ? node.value.trim() : ""; };
       return {
-        website: g("#rsvp-website"), fullName: g("#rsvp-name"), phone: g("#rsvp-phone"), email: g("#rsvp-email"),
+        website: g("#rsvp-website"), fullName: g("#rsvp-name"), phone: g("#rsvp-phone"), email: "",
         attending: att ? att.value : "",
         days: yes ? $$('input[name="days"]:checked', form).map(function (cb) { return cb.value; }) : [],
         guestCount: yes ? Number($("#rsvp-guests").value) || 1 : 0, otherNames: yes ? g("#rsvp-others") : "",
@@ -345,7 +346,6 @@ import "../../site.config.js";
       }
       if (data.fullName.length < 2) fail("name", "Please tell us your full name.", $("#rsvp-name"));
       if (data.phone.replace(/\D/g, "").length < 7) fail("phone", "Check your phone or WhatsApp number.", $("#rsvp-phone"));
-      if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) fail("email", "Check that email address, or leave it blank.", $("#rsvp-email"));
       if (!data.attending) {
         fail("attending", "Let us know if you can join us.", $('input[name="attending"]', form));
       } else if (data.attending === "Joyfully accepts") {

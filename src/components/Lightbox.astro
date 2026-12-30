@@ -1,15 +1,14 @@
 <!-- Soft Lightbox Dialog -->
-<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
   <div class="lightbox__backdrop" data-close-lightbox></div>
   <div class="lightbox__stage">
-    <button type="button" class="lightbox__close" data-close-lightbox aria-label="Close image viewer">×</button>
-    <button type="button" class="lightbox__nav lightbox__nav--prev" data-lightbox-prev aria-label="Previous painting">‹</button>
+    <button type="button" class="lightbox__close" data-close-lightbox aria-label="Close photo viewer">×</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" data-lightbox-prev aria-label="Previous photo">‹</button>
     <figure class="lightbox__figure">
-      <img id="lightbox-img" src="" alt="" width="900" height="1600" decoding="async">
-      <figcaption id="lightbox-caption" class="lightbox__caption"></figcaption>
+      <img id="lightbox-img" src="" alt="" width="960" height="1280" decoding="async">
     </figure>
     <p id="lightbox-counter" class="lightbox__counter" aria-live="polite"></p>
-    <audio id="album-audio" preload="none" controls aria-label="Painting soundtrack"></audio>
-    <button type="button" class="lightbox__nav lightbox__nav--next" data-lightbox-next aria-label="Next painting">›</button>
+    <audio id="album-audio" preload="none" controls aria-label="Album soundtrack"></audio>
+    <button type="button" class="lightbox__nav lightbox__nav--next" data-lightbox-next aria-label="Next photo">›</button>
   </div>
 </div>

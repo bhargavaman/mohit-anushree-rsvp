@@ -2453,14 +2453,7 @@ a:hover {
   pointer-events: none;
 }
 
-.gallery-tile img[src$="/mehendi.webp"] { object-position: center 16%; }
-.gallery-tile img[src$="/party.webp"] { object-position: center 12%; }
-
-.gallery-tile__caption {
-  display: none;
-}
-
-/* The record slides out behind the selected painting. */
+/* The record slides out behind the selected photo. */
 .gallery-tile[data-slot="0"]::before {
   content: "";
   position: absolute;
@@ -2488,12 +2481,6 @@ a:hover {
 
 @keyframes album-spin {
   to { transform: rotate(1turn); }
-}
-
-.album-caption h3 {
-  margin: 0.8rem 0 0.1rem;
-  font: 600 clamp(1.6rem, 4vw, 2rem)/1.15 "Cormorant Garamond", Georgia, serif;
-  color: var(--maroon);
 }
 
 .album-caption p, .album-credit, #album-status {
@@ -3014,9 +3001,7 @@ html:not(.dark) .theme-sun {
 .lightbox__figure {
   margin: 0;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 0.65rem;
 }
 
 .lightbox__figure img {
@@ -3033,16 +3018,6 @@ html:not(.dark) .theme-sun {
 #album-audio {
   height: 40px;
   width: min(80vw, 330px);
-}
-
-.lightbox__caption {
-  font-family: var(--font-caps);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ivory);
-  text-align: center;
 }
 
 .lightbox__counter {

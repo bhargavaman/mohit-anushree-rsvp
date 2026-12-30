@@ -1,5 +1,76 @@
 ---
+import { Image } from "astro:assets";
 import CornerSet from "./CornerSet.astro";
+
+import photo01 from "../assets/images/album/01-under-the-lights.jpeg";
+import photo02 from "../assets/images/album/02-holding-hands.jpeg";
+import photo03 from "../assets/images/album/03-at-home.jpeg";
+import photo04 from "../assets/images/album/04-blessings.jpeg";
+import photo05 from "../assets/images/album/05-hand-in-hand.jpeg";
+import photo06 from "../assets/images/album/06-laughing-fit.jpeg";
+import photo07 from "../assets/images/album/07-us.jpeg";
+import photo08 from "../assets/images/album/08-maroon-and-silk.jpeg";
+import photo09 from "../assets/images/album/09-night-out.jpeg";
+import photo10 from "../assets/images/album/10-paper-crane.jpeg";
+import photo11 from "../assets/images/album/11-couch-cuddles.jpeg";
+import photo12 from "../assets/images/album/12-cafe-stop.jpeg";
+import photo13 from "../assets/images/album/13-golden-wall.jpeg";
+import photo14 from "../assets/images/album/14-goofballs.jpeg";
+import photo15 from "../assets/images/album/15-blurry-joy.jpeg";
+import photo16 from "../assets/images/album/16-mirror-selfie.jpeg";
+import photo17 from "../assets/images/album/17-by-the-sea.jpeg";
+import photo18 from "../assets/images/album/18-city-lights.jpeg";
+import photo19 from "../assets/images/album/19-silly-us.jpeg";
+import photo20 from "../assets/images/album/20-together.jpeg";
+import photo21 from "../assets/images/album/21-mr-groom.jpeg";
+import photo22 from "../assets/images/album/22-three-cheers.jpeg";
+import photo23 from "../assets/images/album/23-at-the-temple.jpeg";
+
+const albumPhotos = [
+  { src: photo01, alt: "Mohit in a white kurta leans his forehead against Anushree's beneath purple fairy lights.", focus: "center 35%" },
+  { src: photo02, alt: "Mohit in a blue kurta and sunglasses stands hand in hand with Anushree in a pink embroidered outfit before a flower-decorated wooden door.", focus: "center 30%" },
+  { src: photo03, alt: "Mohit in a light blue kurta and Anushree in a yellow saree sit together smiling at home.", focus: "center 35%" },
+  { src: photo04, alt: "Mohit and Anushree, in a yellow saree, smile beside a flower-decorated home shrine.", focus: "center 35%" },
+  { src: photo05, alt: "Close-up of Mohit holding Anushree's hand, showing the henna on her palm.", focus: "center 45%" },
+  { src: photo06, alt: "Anushree laughs with her hands on her cheeks while Mohit laughs behind her in a dim booth.", focus: "center 35%" },
+  { src: photo07, alt: "Close-up selfie of Mohit in a maroon kurta and Anushree smiling together.", focus: "center 35%" },
+  { src: photo08, alt: "Mohit in a maroon kurta and Anushree in a maroon saree share a laugh in a doorway.", focus: "center 30%" },
+  { src: photo09, alt: "Mohit in a black T-shirt and Anushree in a white top pose together outside at night.", focus: "center 30%" },
+  { src: photo10, alt: "A hand holds a folded paper crane up against a blue sky with soft clouds.", focus: "center 50%" },
+  { src: photo11, alt: "Anushree in a light blue outfit hugs Mohit as they sit together on a grey couch.", focus: "center 35%" },
+  { src: photo12, alt: "Anushree and Mohit lean in for a selfie over drinks at a cafe table.", focus: "center 35%" },
+  { src: photo13, alt: "Mohit and Anushree hug against a warm yellow wall, Anushree looking up at him.", focus: "center 35%" },
+  { src: photo14, alt: "A close-up selfie of Mohit sticking his tongue out while Anushree smiles.", focus: "center 35%" },
+  { src: photo15, alt: "A candid, slightly blurred selfie of Mohit in glasses and Anushree in a turquoise top.", focus: "center 35%" },
+  { src: photo16, alt: "Anushree in a cream saree takes a mirror selfie with Mohit standing behind her.", focus: "center 35%" },
+  { src: photo17, alt: "Mohit and Anushree smile for a selfie on a beach at sunset.", focus: "center 35%" },
+  { src: photo18, alt: "Mohit and Anushree stand with their arms around each other on a rooftop at dusk, with a city skyline behind them.", focus: "center 60%" },
+  { src: photo19, alt: "A playful close-up selfie of Mohit and Anushree making funny faces.", focus: "center 35%" },
+  { src: photo20, alt: "Mohit and Anushree sit close together on a swing surrounded by plants.", focus: "center 45%" },
+  { src: photo21, alt: "Mohit in a black T-shirt and sunglasses gives a thumbs-up outside an illuminated building at night.", focus: "center 35%" },
+  { src: photo22, alt: "A Polaroid-style photo of Mohit and Anushree celebrating in party hats with a friend.", focus: "center 45%" },
+  { src: photo23, alt: "Mohit in a pink kurta and Anushree in a dark green saree stand before a tall white temple tower.", focus: "center 55%" },
+];
+
+const songs = [
+  { track: "USUAN1700006", song: "Hidden Wonders", video: "BddP6PYo2gs", hit: "Kesariya", film: "Brahmāstra" },
+  { track: "USUAN1900019", song: "Lotus", video: "Eg0_lQqJccc", hit: "Apsara Aali", film: "Natarang" },
+  { track: "USUAN1400049", song: "Vadodora", video: "crrHSFnM3ic", hit: "London Thumakda", film: "Queen" },
+  { track: "USUAN2100001", song: "Guzheng City", video: "tlZO7G-D0mg", hit: "Jashn-E-Bahaaraa", film: "Jodhaa Akbar" },
+  { track: "USUAN1400018", song: "Jalandhar", video: "LSGpwnSvpDo", hit: "Mehndi Hai Rachnewali", film: "Zubeidaa" },
+  { track: "USUAN1400050", song: "Vadodora Chill Mix", video: "jCEdTq3j-0U", hit: "Gallan Goodiyaan", film: "Dil Dhadakne Do" },
+  { track: "USUAN1400017", song: "Reawakening", video: "Dm6YRJHy64c", hit: "Raataan Lambiyan", film: "Shershaah" },
+  { track: "USUAN1400003", song: "Dhaka", video: "MbWpPuuU1Vc", hit: "Bole Chudiyan", film: "Kabhi Khushi Kabhie Gham" },
+  { track: "USUAN1100708", song: "Finding the Balance", video: "Cu3QpWEfqgg", hit: "Tenu Leke", film: "Salaam-E-Ishq" },
+  { track: "USUAN1100682", song: "Eastern Thought", video: "ptMw5llgfOs", hit: "Din Shagna Da", film: "Phillauri" },
+  { track: "USUAN1100044", song: "There is Romance", video: "bd3NoWtEq2c", hit: "Kudmayi", film: "Rocky Aur Rani Kii Prem Kahaani" },
+  { track: "USUAN1400053", song: "Naraina", video: "4WRJHbL4dAk", hit: "Kala Chashma", film: "Baar Baar Dekho" },
+];
+
+const photos = albumPhotos.map((photo, index) => ({
+  ...photo,
+  ...songs[index % songs.length],
+}));
 ---
 
 <!-- ================================================================
@@ -10,78 +81,25 @@ import CornerSet from "./CornerSet.astro";
     <div class="section-head reveal">
       <p class="chapter-label">Chapter 04 · The album</p>
       <h2 id="gallery-title" class="section-title">The wedding album</h2>
-      <p class="section-lead">Swipe through the paintings. Tap one to see it larger, or press play to hear its song.</p>
+      <p class="section-lead">Swipe through our photos. Tap one to see it larger, or press play to hear its song.</p>
     </div>
 
     <div class="album-rail" role="group" aria-label="Wedding album" aria-roledescription="carousel">
       <div class="album-covers">
-        <button type="button" class="gallery-tile" data-track="USUAN1700006" data-song="Hidden Wonders"
-          data-video="BddP6PYo2gs" data-hit="Kesariya" data-film="Brahmāstra" aria-label="View painting: The Palace by the Lotus Pond">
-          <img src="/assets/art/palace.webp" alt="Watercolour painting of the wedding palace by a lotus pond" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">The Palace</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1900019" data-song="Lotus"
-          data-video="Eg0_lQqJccc" data-hit="Apsara Aali" data-film="Natarang" aria-label="View painting: Turmeric and Silk">
-          <img src="/assets/art/turmeric.webp" alt="Close-up painting of swirled golden turmeric in an engraved brass platter on crimson silk" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Turmeric &amp; Silk</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400049" data-song="Vadodora"
-          data-video="crrHSFnM3ic" data-hit="London Thumakda" data-film="Queen" aria-label="View painting: Phoolon Ki Haldi">
-          <img src="/assets/art/haldi.webp" alt="Painting of marigold arches and turmeric platter for Haldi" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Phoolon Ki Haldi</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN2100001" data-song="Guzheng City"
-          data-video="tlZO7G-D0mg" data-hit="Jashn-E-Bahaaraa" data-film="Jodhaa Akbar" aria-label="View painting: Marigold and Jasmine Garlands">
-          <img src="/assets/art/marigold-strands.webp" alt="Painting of hanging marigold and jasmine flower garlands with falling petals before a chandelier hall" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Marigold &amp; Jasmine</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400018" data-song="Jalandhar"
-          data-video="LSGpwnSvpDo" data-hit="Mehndi Hai Rachnewali" data-film="Zubeidaa" aria-label="View painting: Mehendi">
-          <img src="/assets/art/mehendi.webp" alt="Painting of henna-adorned palms over warm marigold wash" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Mehendi</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400050" data-song="Vadodora Chill Mix"
-          data-video="jCEdTq3j-0U" data-hit="Gallan Goodiyaan" data-film="Dil Dhadakne Do" aria-label="View painting: Chaak and Bhaat">
-          <img src="/assets/art/chaak-bhaat-hall.webp" alt="Painting of the sunlit palace corridor with a brass Chaak and Bhaat platter of silk sarees, marigolds, bangles, coconut, and brass kalash" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Chaak &amp; Bhaat</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400017" data-song="Reawakening"
-          data-video="Dm6YRJHy64c" data-hit="Raataan Lambiyan" data-film="Shershaah" aria-label="View painting: Evening Diyas">
-          <img src="/assets/art/diya-close.webp" alt="Close-up painting of a glowing ornate brass diya lamp lined along a stone parapet beneath marigold garlands" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Evening Diyas</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400003" data-song="Dhaka"
-          data-video="MbWpPuuU1Vc" data-hit="Bole Chudiyan" data-film="Kabhi Khushi Kabhie Gham" aria-label="View painting: Borchoti at Dusk">
-          <img src="/assets/art/borchoti.webp" alt="Painting of sunset poolside gazebo for Borchoti" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Borchoti</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1100708" data-song="Finding the Balance"
-          data-video="Cu3QpWEfqgg" data-hit="Tenu Leke" data-film="Salaam-E-Ishq" aria-label="View painting: The Baraat">
-          <img src="/assets/art/baraat.webp" alt="Painting of the decorated white mare and dhol drums for the Baraat" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Baraat</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1100682" data-song="Eastern Thought"
-          data-video="ptMw5llgfOs" data-hit="Din Shagna Da" data-film="Phillauri" aria-label="View painting: The Toran and Mandap">
-          <img src="/assets/art/garland-mandap.webp" alt="Painting framing the lakeside floral mandap through a garland of marigolds and mango leaves" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">The Toran</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1100044" data-song="There is Romance"
-          data-video="bd3NoWtEq2c" data-hit="Kudmayi" data-film="Rocky Aur Rani Kii Prem Kahaani" aria-label="View painting: The Wedding Mandap">
-          <img src="/assets/art/wedding.webp" alt="Painting of bride and groom walking towards the lakeside mandap" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">The Wedding</span>
-        </button>
-        <button type="button" class="gallery-tile" data-track="USUAN1400053" data-song="Naraina"
-          data-video="4WRJHbL4dAk" data-hit="Kala Chashma" data-film="Baar Baar Dekho" aria-label="View painting: Evening Party">
-          <img src="/assets/art/party.webp" alt="Painting of fireworks over the night poolside gazebo for the wedding party" width="900" height="1600" loading="lazy" decoding="async">
-          <span class="gallery-tile__caption">Let's Party!</span>
-        </button>
+        {photos.map((photo, index) => (
+          <button type="button" class="gallery-tile" data-track={photo.track} data-song={photo.song}
+            data-video={photo.video} data-hit={photo.hit} data-film={photo.film}
+            aria-label={`View photo: ${photo.alt}`}>
+            <Image src={photo.src} alt={photo.alt} width={960} format="webp" loading="lazy" decoding="async"
+              style={`object-position: ${photo.focus}`} />
+          </button>
+        ))}
       </div>
       <div class="album-caption" aria-live="polite" aria-atomic="true">
-        <h3 id="album-title"></h3>
         <p id="album-song"></p>
       </div>
       <div class="album-controls">
-        <button type="button" class="album-arrow" id="album-prev" aria-label="Previous painting">‹</button>
+        <button type="button" class="album-arrow" id="album-prev" aria-label="Previous photo">‹</button>
         <div class="album-ticks" aria-hidden="true"></div>
         <button type="button" id="album-play" aria-label="Play song">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
@@ -90,7 +108,7 @@ import CornerSet from "./CornerSet.astro";
           </svg>
         </button>
         <div class="album-ticks" aria-hidden="true"></div>
-        <button type="button" class="album-arrow" id="album-next" aria-label="Next painting">›</button>
+        <button type="button" class="album-arrow" id="album-next" aria-label="Next photo">›</button>
       </div>
       <p id="album-status" role="status"></p>
       <p class="album-credit" id="album-instrumental-credit" hidden>Music by <a id="album-source" href="https://incompetech.com/music/royalty-free/" target="_blank" rel="noopener noreferrer">Kevin MacLeod</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>

@@ -525,7 +525,7 @@ import "../../site.config.js";
     if (!box || !tiles.length) return;
     var rail = $(".album-rail"), covers = $(".album-covers", rail);
     var audio = $("#album-audio"), play = $("#album-play"), status = $("#album-status");
-    var img = $("#lightbox-img"), cap = $("#lightbox-caption"), ctr = $("#lightbox-counter");
+    var img = $("#lightbox-img"), ctr = $("#lightbox-counter");
     var closeBtn = $(".lightbox__close", box);
     var idx = -1, touchX = null, song, galleryWarm = false, waitingTimer = null;
     var prefetched = Object.create(null);
@@ -601,7 +601,6 @@ import "../../site.config.js";
       });
       var active = tiles[idx], data = active.dataset;
       song = hits ? data.hit : data.song;
-      $("#album-title").textContent = $(".gallery-tile__caption", active).textContent;
       $("#album-song").textContent = (idx + 1) + " / " + tiles.length + " · " + song;
       if (hits) {
         $("#album-film").textContent = data.film;
@@ -632,10 +631,11 @@ import "../../site.config.js";
       warmObserver.observe(rail);
     }
     function updateViewer() {
-      var painting = $("img", tiles[idx]);
-      img.src = painting.src;
-      img.alt = painting.alt;
-      cap.textContent = $("#album-title").textContent + " · " + song;
+      var photo = $("img", tiles[idx]);
+      img.src = photo.currentSrc || photo.src;
+      img.alt = photo.alt;
+      img.setAttribute("width", photo.getAttribute("width"));
+      img.setAttribute("height", photo.getAttribute("height"));
       ctr.textContent = (idx + 1) + " / " + tiles.length;
       audio.setAttribute("aria-label", song);
     }

@@ -1,6 +1,6 @@
 # Mohit and Anushree wedding invitation
 
-This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 8:00 AM. It is an Astro static site built with bun, with no external font requests and no analytics.
+This repository holds the static wedding invitation and RSVP site for Mohit Bhargava and Anushree Tayade on 6 and 7 March 2027, with check-out on 8 March 2027 at 10:00 AM. It is an Astro static site built with bun, with no external font requests and no analytics.
 
 ## Files
 

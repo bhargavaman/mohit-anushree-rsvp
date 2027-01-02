@@ -9,7 +9,7 @@ Fill in every item below in `site.config.js` before sending the link on WhatsApp
 - [ ] **WhatsApp fallback contact** (`rsvpFallback.displayName`, `displayPhone`, `whatsappDigits`): fill in the backup contact name, display phone, and country-code digits with no spaces (e.g. `"919876543210"`).
 - [x] Added the venue address and PIN code in `venue.addressLines`.
 - **Google Maps link** (`venue.googleMapsUrl`) & **Directions link** (`venue.directionsUrl`): currently set to `https://maps.app.goo.gl/jds25HbtxD7WqfcYA` (and encoded in the scannable QR card). Update both — and re-generate the inline QR SVG — if the pin changes.
-- [ ] **Transit & arrival notes** (`venue.arrivalNotes`, `parkingNotes`, `nearestAirport`, `nearestStation`): fill in check-in/gate details, parking, nearest airport, and nearest railway station with approximate drive times.
+- [ ] **Parking & transit** (`venue.parkingNotes`, `nearestAirport`, `nearestStation`): fill in parking details and confirm the nearest airport and railway station.
 - [ ] **Local contact numbers** (`venue.localContacts`): fill in names and phone numbers for the Bhargava family contact, Tayade family contact, and venue/travel desk.
 - [ ] **Dress codes** (`dressCodeComingSoon`, `dressCodes`): currently displays "Coming soon". Review/edit the suggested colour moods in `dressCodes`, remove `TODO:` notes, and switch `dressCodeComingSoon: false` when ready to publish them.
 

@@ -31,8 +31,8 @@ window.SITE_CONFIG = {
     mastheadShort: "MAR 2027",
     saturdayLabel: "Saturday 6 March 2027",
     sundayLabel: "Sunday 7 March 2027",
-    checkoutLine: "Check-out Monday 8 March 2027, 8:00 AM",
-    footerCheckout: "Check-out 8 March 2027, 8:00 AM",
+    checkoutLine: "Check-out Monday 8 March 2027, 10:00 AM",
+    footerCheckout: "Check-out 8 March 2027, 10:00 AM",
   },
 
   // TODO: Confirm your preferred RSVP reply-by date before sending.
@@ -66,11 +66,10 @@ window.SITE_CONFIG = {
     // Direct Google Maps directions link.
     directionsUrl: "https://maps.app.goo.gl/jds25HbtxD7WqfcYA",
 
-    // TODO: Update arrival, parking and transit notes for guests.
-    arrivalNotes: "Check-in time, gate instructions, and welcome desk details.",
+    // Parking and transit notes for guests.
     parkingNotes: "On-site / valet parking details for guests driving in.",
-    nearestAirport: "TODO: Nearest airport name and approximate drive time.",
-    nearestStation: "Nearest railway station name and approximate drive time.",
+    nearestAirport: "Devi Ahilyabai Holkar Airport, Indore (IDR)",
+    nearestStation: "Ujjain Junction, Ujjain",
 
     // TODO: Add 1 to 3 local family or coordinator phone numbers.
     localContacts: [

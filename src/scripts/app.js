@@ -122,7 +122,7 @@ import "../../site.config.js";
     var transit = $("#transit-list");
     if (transit) {
       transit.innerHTML = "";
-      [["Arrival & check-in", v.arrivalNotes], ["Parking", v.parkingNotes],
+      [["Parking", v.parkingNotes],
        ["Nearest airport", v.nearestAirport], ["Nearest railway station", v.nearestStation]]
         .forEach(function (pair) {
           if (!pair[1]) return;
